@@ -29,6 +29,34 @@ function lastDay(e) {
 var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' });
 function isUpcoming(e) { return lastDay(e) >= today; }
 
+/* Event text with links: first the ones given in data.js, then titles that have their own page */
+var PAGES = [
+  ['The Lost Color', 'the-lost-color.html'], ['Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html'], ['Ohnmacht', 'ohnmacht.html'],
+  ['Vertical Movements', 'vertical-movements.html'], ['Secret Shots', 'secret-shots.html'], ['Panoptik', 'panoptik.html'], ['Ployz', 'feedback-for-the-last-shelter.html'],
+  ['Performance for film and tapes', 'film-and-tapes.html'], ['performance for film and tapes', 'film-and-tapes.html'], ['T.A.T.V.', 'tatv.html'],
+  ['emitter micro', 'emitter-micro.html'], ['John Bock', 'john-bock.html']
+];
+function linked(text, links) {
+  var span = el('span'), spots = [];
+  function add(word, url) {
+    var at = text.indexOf(word), end = at + word.length;
+    if (at < 0 || spots.some(function (s) { return at < s[1] && end > s[0]; })) return;
+    spots.push([at, end, url]);
+  }
+  for (var w in links || {}) add(w, links[w]);
+  PAGES.forEach(function (p) { add(p[0], p[1]); });
+  spots.sort(function (a, b) { return a[0] - b[0]; });
+  var pos = 0;
+  spots.forEach(function (s) {
+    span.appendChild(document.createTextNode(text.slice(pos, s[0])));
+    var a = el('a', { href: s[2], text: text.slice(s[0], s[1]) });
+    if (/^https?:/.test(s[2])) { a.target = '_blank'; a.rel = 'noopener'; }
+    span.appendChild(a); pos = s[1];
+  });
+  span.appendChild(document.createTextNode(text.slice(pos)));
+  return span;
+}
+
 /* Archive: grouped by year, latest 3 years open */
 var archive = document.getElementById('archive');
 if (archive) {
@@ -42,7 +70,7 @@ function renderArchive() {
     var list = EVENTS.filter(function (e) { return e[0] === y; });
     var ul = el('ul');
     list.forEach(function (e) {
-      var txt = el('span', { text: e[2] });
+      var txt = linked(e[2], e[3]);
       if (isUpcoming(e)) txt.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
       ul.appendChild(el('li', {}, [el('time', { text: e[1] }), txt]));
     });
@@ -115,7 +143,7 @@ if (nd) {
   if (up) {
     nd.appendChild(el('small', { text: 'Next' }));
     nd.appendChild(el('b', { text: up[1] + ' ' + up[0] }));
-    nd.appendChild(el('span', { text: up[2] }));
+    nd.appendChild(linked(up[2], up[3]));
     nd.hidden = false;
   }
 }

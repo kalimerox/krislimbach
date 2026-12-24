@@ -315,3 +315,7 @@ footer a:hover { color: var(--accent); }
 .legal-en { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--line); }
 .load-players { grid-column: 1 / -1; }
 .load-players p { margin: 4px 0 0; font-size: 15px; color: var(--ink-mute); }
+
+/* Links inside the dates */
+.year li a, .next-date a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
+.year li a:hover, .next-date a:hover { color: var(--accent); }
