@@ -206,7 +206,7 @@ var DISCO = [
   ['Live at Plateforme Paris 21.04.2014', 'Anton Mobin, Kris Limbach & Hopek Quirin · amp-recs · amp140 · 2016', 'https://archive.org/details/amp140'],
   ['PARAL-LEL', 'Hopek Quirin & Kris Limbach · Classwar Karaoke · 2015', 'https://web.archive.org/web/20150517044605/http://classwarkaraoke.bandcamp.com:80/album/paral-lel-nr1-15'],
   ['21', 'Hopek Quirin (microcassettes, bass) & Kris Limbach (tapes, prepared drums) · live at Taborkirche Berlin, 04.04.2014 · amp-recs · amp137 · 2014', 'https://archive.org/details/amp137'],
-  ['The Don Don', 'Guido Henneböhl, Hopek Quirin & Kris Limbach · on Classwar Karaoke 0027 Survey', 'https://archive.org/details/Classwar_Karaoke_-_0027_Survey-16882'],
+  ['The Don Don', 'Guido Henneböhl, Hopek Quirin & Kris Limbach · on Classwar Karaoke 0027 Survey · 2014', 'https://archive.org/details/Classwar_Karaoke_-_0027_Survey-16882'],
   ['Kein Zurück!', 'Kris Limbach, Miguel A. Garcia & Kerstin Podbiel · VHS multiple + art print, ed. 33 · Staalplaat · 2013', 'https://krislimbach.bandcamp.com/album/kein-zur-ck'],
   ['Hopek Quirin, Anton Mobin & Kris Limbach', 'CD · emitter micro · 2013 · review: Vital Weekly 884', 'https://emittermicro.bandcamp.com/album/hopek-quirin-anton-mobin-kris-limbach'],
   ['9th result of the double-deaf experiment with bubbles', 'Kotomi Nishiwaki, Yuko Matsuyama, Kris Limbach & Hopek Quirin · 9-PARAL-LEL on Classwar Karaoke 0021 Survey', 'http://freemusicarchive.org/music/Classwar_Karaoke/Classwar_Karaoke_-_0021_Survey/'],
