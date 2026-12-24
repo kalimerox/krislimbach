@@ -46,7 +46,7 @@ function renderArchive() {
       if (isUpcoming(e)) txt.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
       ul.appendChild(el('li', {}, [el('time', { text: e[1] }), txt]));
     });
-    var h = el('h4', { text: y }, [el('small', { text: list.length + (list.length === 1 ? ' date' : ' dates') })]);
+    var h = el('h4', { text: y });
     archive.appendChild(el('div', { class: 'year' }, [h, ul]));
   });
   archToggle.textContent = archAll ? 'show less' : 'full archive (' + years[years.length - 1] + ' to ' + years[3] + ')';
