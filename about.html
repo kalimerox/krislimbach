@@ -80,7 +80,7 @@
     <div class="nl sib-form">
       <div id="sib-form-container" class="sib-form-container">
         <p class="nl-intro">Concerts, films and releases, now and then.</p>
-        <div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Something went wrong. Please try again.</span></div></div>
+        <div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Something went wrong. Please try again. If you use an ad blocker, switch it off for this page.</span></div></div>
         <div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Thank you. Please check your inbox and confirm your email address.</span></div></div>
         <div id="sib-container" class="sib-container--large sib-container--vertical">
           <form id="sib-form" method="POST" action="https://bb07ea0e.sibforms.com/serve/MUIFAKTm_vX5NpkFbBBmhzLqE_rqdCmoNe2dLQl5vNN5dxMPNmXWWwC7jVXCrIgDNGpkOcXpxsBSnJ9PMzkxxKSdTTtrHUh3jOeaUTQXCIJUCUx-fvQC2y3DrylNKdtEmL6d2EzJxnzAuEhgL8-zRpF6bqkUFryVHDmZrNMpBAmaiJqh4NmThxqra8BVe4mskqmtbAx4xp0I0NdM" data-type="subscription">
@@ -116,37 +116,34 @@
 <script src="data.js"></script>
 <script src="site.js"></script>
 <script>
-  window.LOCALE = 'en';
-  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = 'Please enter a valid email address.';
-  window.REQUIRED_ERROR_MESSAGE = 'Please fill in your email address.';
-  window.GENERIC_INVALID_MESSAGE = window.INVALID_NUMBER = 'Please check your entry and try again.';
-  window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code.';
-  window.INVALID_DATE = 'Please enter a valid date.';
-  window.REQUIRED_MULTISELECT_MESSAGE = 'Please choose at least one option.';
-  window.translation = { common: { selectedList: '{quantity} list selected', selectedLists: '{quantity} lists selected', selectedOption: '{quantity} selected', selectedOptions: '{quantity} selected' } };
-  var AUTOHIDE = Boolean(0);
-  /* The script from Brevo is loaded only when someone uses the form */
-  (function () {
-    var form = document.getElementById('sib-form'), done = false;
-    function load() {
-      if (done) return; done = true;
-      var s = document.createElement('script');
-      s.src = 'https://sibforms.com/forms/end-form/build/main.js';
-      document.body.appendChild(s);
-    }
-    /* Brevo's script does not check the address itself, so stop a wrong one here */
-    var field = document.getElementById('EMAIL'), error = form.querySelector('.entry__error');
-    window.addEventListener('submit', function (e) {
-      var v = field.value.trim();
-      if (e.target !== form || !v || /^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(v)) return;
-      e.preventDefault(); e.stopImmediatePropagation();
-      error.textContent = window.EMAIL_INVALID_MESSAGE;
-      field.focus();
-    }, true);
-    field.addEventListener('input', function () { error.textContent = ''; });
-    form.addEventListener('focusin', load);
-    form.addEventListener('pointerdown', load);
-  })();
+/* Newsletter: sends the form to Brevo in the background, without any script from Brevo */
+(function () {
+  var form = document.getElementById('sib-form'), field = document.getElementById('EMAIL');
+  var error = form.querySelector('.entry__error'), button = document.querySelector('button[form="sib-form"]');
+  var ok = document.getElementById('success-message'), bad = document.getElementById('error-message'), busy = false;
+  form.noValidate = true;
+  function show(box, on) { box.classList.toggle('sib-form-message-panel--active', on); }
+  function wrong(text) { error.textContent = text; field.focus(); }
+  field.addEventListener('input', function () { error.textContent = ''; });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    var v = field.value.trim();
+    show(ok, false); show(bad, false); error.textContent = '';
+    if (!v) return wrong('Please fill in your email address.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(v)) return wrong('Please enter a valid email address.');
+    busy = true; button.disabled = true;
+    fetch(form.action + '?isAjax=1', { method: 'POST', body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.success) throw new Error('not saved');
+        if (/confirm/i.test(d.message || '')) ok.querySelector('.sib-form-message-panel__inner-text').textContent = 'Thank you. Please check your inbox and confirm your email address.';
+        show(ok, true); form.reset();
+      })
+      .catch(function () { show(bad, true); })
+      .then(function () { busy = false; button.disabled = false; });
+  });
+})();
 </script>
 </body>
 </html>
