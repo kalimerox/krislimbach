@@ -193,7 +193,7 @@ var RELEASES = [
 ];
 
 var DISCO = [
-  ['The Last Minute Of', 'annual series · one minute of sound distilled from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
+  ['The Last Minute Of', 'annual series · one minute of sound from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
     ['2025', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2025', 'img/lmo-2025.jpg'],
     ['2024', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2024', 'img/lmo-2024.jpg'],
     ['2023', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2023', 'img/lmo-2023.jpg'],
