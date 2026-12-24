@@ -215,7 +215,7 @@ var DISCO = [
   ]],
   ['Full Album', 'solo album, developed at EMS Stockholm · dents de scie · digital, 17 tracks · 2024', 'https://dents-de-scie.bandcamp.com/album/full-album'],
   ['A Computerized Star', 'on point cloud noise II · Silent Records · 2022', 'https://silentrecords.bandcamp.com/album/point-cloud-noise-ii'],
-  ['Spectral Evidence', 'Rieko Okuda & Kris Limbach · Zeromoon · cassette & digital · 2021', 'https://zeromoon.bandcamp.com/album/spectral-evidence'],
+  ['Spectral Evidence', 'Rieko Okuda & Kris Limbach · Zeromoon · cassette & digital · 2020', 'https://zeromoon.bandcamp.com/album/spectral-evidence'],
   ['Audiosfera. Experimentación sonora 1980-2020', 'exhibition and release · Museo Reina Sofía, Madrid · curated by Francisco López · 2020', 'https://www.museoreinasofia.es/en/exhibition/audiosphere'],
   ['A*rray 4, Pt. 1', 'Wendy Eisenberg, Jonathan Zorn, Kris Limbach & Gil Sansón · Andy Graydon · on A*rray, 2020', 'https://andygraydon.bandcamp.com/album/a-rray-4'],
   ['XQX: Next Quasi Complex', 'John Bock & Kris Limbach · vinyl · Verlag der Buchhandlung Walther König · 2020', 'https://krislimbach.bandcamp.com/album/xqx-n-4h'],
