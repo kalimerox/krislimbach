@@ -147,3 +147,82 @@ if (nd) {
     nd.hidden = false;
   }
 }
+
+/* Front page: three dates. Upcoming ones first, soonest on top, then the most recent past ones */
+var latest = document.getElementById('latest');
+if (latest) {
+  var byDay = function (a, b) { return lastDay(a) < lastDay(b) ? -1 : 1; };
+  var soon = EVENTS.filter(isUpcoming).sort(byDay).slice(0, 3);
+  var past = EVENTS.filter(function (e) { return !isUpcoming(e); }).sort(byDay).reverse();
+  soon.concat(past).slice(0, 3).forEach(function (e) {
+    var txt = linked(e[2], e[3]);
+    if (isUpcoming(e)) txt.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
+    latest.appendChild(el('li', {}, [el('time', { text: e[1] + ' ' + e[0] }), txt]));
+  });
+}
+
+/* Archive page: works, releases and dates in one list, with filters and search */
+var full = document.getElementById('full-archive');
+if (full) {
+  var FILTERS = [['', 'All'], ['film', 'Film'], ['sound', 'Sound'], ['live', 'Live'], ['release', 'Releases'], ['exhibition', 'Exhibitions'], ['curating', 'Curating'], ['teaching', 'Workshops & residencies']];
+  var RELEASE_YEARS = { 'Extra Skeleton': '2017', '9th result of the double-deaf experiment with bubbles': '2013' };
+  var kinds = function (t) {
+    var k = [];
+    if (/T\.A\.T\.V|emitter (micro|night)/.test(t) && !/release/.test(t)) k.push('curating');
+    if (/workshop|talk|symposium|martial arts/i.test(t)) k.push('teaching');
+    if (/residency/i.test(t)) k.push('teaching');
+    if (/Lost Color|Dysfunctional Airports|shooting|screening|Miradas|Ohnmacht/i.test(t)) k.push('film');
+    if (/exhibition|installation|Broken Music|window interface/i.test(t)) k.push('exhibition');
+    if (/vinyl release/i.test(t)) k.push('release');
+    if (!k.length || /perform|concert|\blive\b|duo|solo|trio|T\.A\.T\.V/i.test(t)) k.push('live');
+    return k;
+  };
+  var entries = [];
+  EVENTS.forEach(function (e) { entries.push({ year: e[0], when: e[1], text: e[2], kinds: kinds(e[2]), node: function () { return linked(e[2], e[3]); }, soon: isUpcoming(e) }); });
+  function release(title, credits, url, year) {
+    entries.push({ year: year, when: 'release', text: title + ' ' + credits, kinds: ['release'], node: function () {
+      var a = url ? el('a', { href: url, text: title }) : el('span', { text: title });
+      if (/^https?:/.test(url || '')) { a.target = '_blank'; a.rel = 'noopener'; }
+      return el('span', {}, [a, el('small', { text: credits ? ' ' + credits : '' })]);
+    } });
+  }
+  DISCO.forEach(function (d) {
+    if (d[3]) return d[3].forEach(function (p) {
+      var own = /^\d{4}$/.test(p[0]);
+      release(own ? d[0] + ' ' + p[0] : p[0], p[1], p[2], own ? p[0] : p[1].match(/\d{4}/g).pop());
+    });
+    release(d[0], d[1], d[2], RELEASE_YEARS[d[0]] || (d[1].match(/\b20\d\d\b/g) || ['']).pop());
+  });
+  var plain = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var box = document.getElementById('find'), bar = document.getElementById('filters'), current = '';
+  function group(name, items) {
+    if (!items.length) return;
+    full.appendChild(el('div', { class: 'year' }, [el('h2', { text: name }), el('ul', {}, items)]));
+  }
+  function draw() {
+    var words = plain(box.value).split(/\s+/).filter(Boolean);
+    var hit = function (text, k) { text = plain(text); return (!current || k.indexOf(current) >= 0) && words.every(function (w) { return text.indexOf(w) >= 0; }); };
+    full.innerHTML = '';
+    group('Works', WORKS.filter(function (w) { return hit(w[0] + ' ' + w[1], w[3].split(' ')); }).map(function (w) {
+      return el('li', { class: 'work' }, [el('a', { href: w[2], text: w[0] }), el('small', { text: w[1] })]);
+    }));
+    var years = entries.map(function (e) { return e.year; }).filter(function (y, i, a) { return a.indexOf(y) === i; }).sort().reverse();
+    years.forEach(function (y) {
+      group(y, entries.filter(function (e) { return e.year === y && hit(e.year + ' ' + e.when + ' ' + e.text, e.kinds); }).map(function (e) {
+        var n = e.node(); if (e.soon) n.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
+        return el('li', {}, [el('time', { text: e.when }), n]);
+      }));
+    });
+    if (!full.firstChild) full.appendChild(el('p', { class: 'none', text: 'Nothing found. Try fewer words or another filter.' }));
+    bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-f') === current); });
+  }
+  FILTERS.forEach(function (f) {
+    var b = el('button', { type: 'button', 'data-f': f[0], text: f[1] });
+    b.addEventListener('click', function () { current = f[0]; try { history.replaceState(null, '', f[0] ? '#' + f[0] : location.pathname); } catch (err) {} draw(); });
+    bar.appendChild(b);
+  });
+  function fromHash() { var h = location.hash.slice(1); current = FILTERS.some(function (f) { return f[0] === h; }) ? h : ''; draw(); }
+  window.addEventListener('hashchange', fromHash);
+  box.addEventListener('input', draw);
+  fromHash();
+}

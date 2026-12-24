@@ -6,6 +6,29 @@
    RELEASES: [title, Bandcamp album id, link]
    DISCO: [title, credits, link (optional), parts (optional): [[title, credits, link, cover image]]]
    ============================================================ */
+/* WORKS: [title, kind, page, filters]   shown at the top of the archive */
+var WORKS = [
+  ['Ohnmacht', 'experimental feature film', 'ohnmacht.html', 'film'],
+  ['The Lost Color', 'feature film', 'the-lost-color.html', 'film'],
+  ['Music for Dysfunctional Airports', 'film', 'music-for-dysfunctional-airports.html', 'film'],
+  ['Feedback for the last Shelter', 'audiovisual performance with Ployz', 'feedback-for-the-last-shelter.html', 'live'],
+  ['Performance for film and tapes', 'live, Super 8 and tape', 'film-and-tapes.html', 'live film'],
+  ['Secret Shots', 'live', 'secret-shots.html', 'live'],
+  ['Panoptik', 'audiovisual performance', 'panoptik.html', 'live'],
+  ['Vertical Movements', 'multichannel composition and performance', 'vertical-movements.html', 'sound live'],
+  ['begin _if_ ()', 'series of compositions', 'begin-if.html', 'sound'],
+  ['Full Album', 'solo album', 'full-album.html', 'sound'],
+  ['The Last Minute Of', 'annual series', 'the-last-minute-of.html', 'sound'],
+  ['The February Tapes', 'tapes', 'february-tapes.html', 'sound'],
+  ['Sonic Landscape Interventions', 'sound art', 'sonic-landscape-interventions.html', 'sound'],
+  ['Sound for film', 'sound design and mix', 'sound-for-film.html', 'sound film'],
+  ['T.A.T.V.', 'expanded television festival', 'tatv.html', 'curating'],
+  ['emitter micro', 'label and festival', 'emitter-micro.html', 'curating'],
+  ['With John Bock', 'music and performance, since 2007', 'john-bock.html', 'sound film'],
+  ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
+  ['Workshops', 'workshops', 'workshops.html', 'teaching']
+];
+
 var EVENTS = [
   ['2026','25 Nov','Performance for film and tapes at Music for Cinemas, Filmrauschpalast Moabit, Berlin'],
   ['2026','3 Sep','Vertical Movements: feedback and multichannel diffusion, Richten 25', { 'Richten 25': 'https://richten25.de/events' }],
@@ -170,7 +193,7 @@ var RELEASES = [
 ];
 
 var DISCO = [
-  ['The Last Minute Of', 'annual series · one minute of sound distilled from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
+  ['The Last Minute Of', 'annual series · one minute of sound from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
     ['2025', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2025', 'img/lmo-2025.jpg'],
     ['2024', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2024', 'img/lmo-2024.jpg'],
     ['2023', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2023', 'img/lmo-2023.jpg'],
