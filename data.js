@@ -244,5 +244,5 @@ var DISCO = [
   ['2(3), incomplete triptychs', 'Kris Limbach & Pierce Warnecke · emitter micro 001 · 2011 · review: The Sound Projector', 'https://emittermicro.wordpress.com/em-001/'],
   ['For Egypt', 'Anton Mobin & kx-second lost Puppy Revolte · International Email Audio Art Project Vol. 9 · 2011', 'https://archive.org/details/InternationalEmailAudioArtProjectVolume9'],
   ['Contrasts', 'Anton Mobin & second lost puppy revolte · International Email Audio Art Project Vol. 5 · 2010', 'http://archive.org/details/InternationalEmailAudioArtProjectVolume5'],
-  ['A Fragment of a dream reminds me', 'Reward Lost Puppy · self-published, 100 copies · 2006']
+  ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
 ];
