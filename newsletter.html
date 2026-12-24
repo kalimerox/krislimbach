@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Newsletter · Kris Limbach</title>
+<meta name="description" content="Newsletter of Kris Limbach: concerts, films and releases, now and then.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <nav class="wrap" aria-label="Main">
+    <a href="index.html" class="brand">Kris Limbach</a>
+    <div class="links"><a href="archive.html">Archive</a><a href="about.html">About</a><a class="out" href="https://krislimbachstudios.com" target="_blank" rel="noopener">Studio &#8599;</a></div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="block" style="padding-top: 48px" aria-labelledby="l-h">
+    <h2 id="l-h" class="label">Newsletter</h2>
+    <!-- Brevo form (artist list). Do not change ids, names or the action URL. -->
+    <div class="nl sib-form">
+      <div id="sib-form-container" class="sib-form-container">
+        <p class="nl-intro">Concerts, films and releases, now and then.</p>
+        <div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Something went wrong. Please try again.</span></div></div>
+        <div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text"><span class="sib-form-message-panel__inner-text">Thank you. Please check your inbox and confirm your email address.</span></div></div>
+        <div id="sib-container" class="sib-container--large sib-container--vertical">
+          <form id="sib-form" method="POST" action="https://bb07ea0e.sibforms.com/serve/MUIFAKTm_vX5NpkFbBBmhzLqE_rqdCmoNe2dLQl5vNN5dxMPNmXWWwC7jVXCrIgDNGpkOcXpxsBSnJ9PMzkxxKSdTTtrHUh3jOeaUTQXCIJUCUx-fvQC2y3DrylNKdtEmL6d2EzJxnzAuEhgL8-zRpF6bqkUFryVHDmZrNMpBAmaiJqh4NmThxqra8BVe4mskqmtbAx4xp0I0NdM" data-type="subscription">
+            <div class="sib-input sib-form-block">
+              <div class="form__entry entry_block">
+                <div class="form__label-row">
+                  <label class="entry__label" for="EMAIL" data-required="*">Your email address</label>
+                  <div class="nl-row">
+                    <div class="entry__field"><input class="input" type="email" id="EMAIL" name="EMAIL" autocomplete="email" value="" placeholder="Your email address" data-required="true" required></div>
+                    <button class="sib-form-block__button sib-form-block__button-with-loader" form="sib-form" type="submit"><svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z"/></svg>Subscribe</button>
+                  </div>
+                </div>
+                <div id="sib-field-fe9ba10ef0c0c0abe802ddc8d7b64db1-3-error" class="entry__error entry__error--primary" role="alert"></div>
+              </div>
+            </div>
+            <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="locale" value="en">
+          </form>
+        </div>
+        <p class="nl-note">You can unsubscribe at any time with the link in every email. <a href="datenschutz.html#newsletter">Privacy</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Kris Limbach · Berlin</div>
+    <div class="row"><a href="newsletter.html">Newsletter</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span>© 2026 Kris Limbach</span></div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="site.js"></script>
+<script>
+  window.LOCALE = 'en';
+  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = 'Please enter a valid email address.';
+  window.REQUIRED_ERROR_MESSAGE = 'Please fill in your email address.';
+  window.GENERIC_INVALID_MESSAGE = window.INVALID_NUMBER = 'Please check your entry and try again.';
+  window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code.';
+  window.INVALID_DATE = 'Please enter a valid date.';
+  window.REQUIRED_MULTISELECT_MESSAGE = 'Please choose at least one option.';
+  window.translation = { common: { selectedList: '{quantity} list selected', selectedLists: '{quantity} lists selected', selectedOption: '{quantity} selected', selectedOptions: '{quantity} selected' } };
+  var AUTOHIDE = Boolean(0);
+  /* The script from Brevo is loaded only when someone uses the form */
+  (function () {
+    var form = document.getElementById('sib-form'), done = false;
+    function load() {
+      if (done) return; done = true;
+      var s = document.createElement('script');
+      s.src = 'https://sibforms.com/forms/end-form/build/main.js';
+      document.body.appendChild(s);
+    }
+    form.addEventListener('focusin', load);
+    form.addEventListener('pointerdown', load);
+  })();
+</script>
+</body>
+</html>
