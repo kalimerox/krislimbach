@@ -1,11 +1,12 @@
 /* ============================================================
    CONTENT LISTS (edit here)
-   EVENTS: [year, date, text]   newest first
+   EVENTS: [year, date, text]   newest first, date as '25 Nov' or '26/27 Mar'
+           Add future dates too: they show as upcoming and move to the past by themselves.
    RELEASES: [title, Bandcamp album id, link]
    DISCO: [title, credits, link (optional), parts (optional): [[title, credits, link, cover image]]]
    ============================================================ */
 var EVENTS = [
-  ['2026','25 Nov','Performance for film and tapes at Music for Cinemas, Filmrauschpalast Moabit, Berlin', 'upcoming'],
+  ['2026','25 Nov','Performance for film and tapes at Music for Cinemas, Filmrauschpalast Moabit, Berlin'],
   ['2026','3 Sep','Vertical Movements: feedback and multichannel diffusion, Richten 25'],
   ['2026','2 Aug','Performance for film, tapes and feedback at Donau 115'],
   ['2026','29/31 May','T.A.T.V. #6 at Galiläakirche, Berlin, with John Bock, Ployz, Teresa Riemann, Jasmin Guffond, JD Zazie, Maria Camila Agudelo, Liz Kosack and Niko de Paula Lefort, with an evening in memory of Hopek Quirin'],

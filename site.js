@@ -5,6 +5,30 @@ function el(tag, attrs, kids) {
   return n;
 }
 
+/* Contact details are stored encoded, so simple address harvesters find nothing in the page source */
+function decode(s) { return atob(s.split('').reverse().join('')); }
+document.querySelectorAll('[data-mail]').forEach(function (n) {
+  var m = decode(n.getAttribute('data-mail'));
+  n.textContent = '';
+  n.appendChild(el('a', { href: 'mailto:' + m, text: m }));
+});
+document.querySelectorAll('[data-lines]').forEach(function (n) {
+  var lines = decode(n.getAttribute('data-lines')).split('|');
+  n.textContent = '';
+  lines.forEach(function (l, i) { if (i) n.appendChild(el('br')); n.appendChild(document.createTextNode(l)); });
+});
+
+/* Dates sort themselves: an event is upcoming until its last day is over (Berlin time).
+   Entries without a day, such as 'Aug/Sep', count until the end of the month. */
+var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function lastDay(e) {
+  var m = MONTHS.indexOf((e[1].match(/[A-Z][a-z]{2}/g) || ['Dec']).pop()) + 1;
+  var d = (e[1].match(/\d+/g) || ['31']).pop();
+  return e[0] + '-' + ('0' + m).slice(-2) + '-' + ('0' + d).slice(-2);
+}
+var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' });
+function isUpcoming(e) { return lastDay(e) >= today; }
+
 /* Archive: grouped by year, latest 3 years open */
 var archive = document.getElementById('archive');
 if (archive) {
@@ -19,7 +43,7 @@ function renderArchive() {
     var ul = el('ul');
     list.forEach(function (e) {
       var txt = el('span', { text: e[2] });
-      if (e[3] === 'upcoming') txt.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
+      if (isUpcoming(e)) txt.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
       ul.appendChild(el('li', {}, [el('time', { text: e[1] }), txt]));
     });
     var h = el('h4', { text: y }, [el('small', { text: list.length + (list.length === 1 ? ' date' : ' dates') })]);
@@ -39,12 +63,20 @@ document.querySelectorAll('.vid').forEach(function (v) {
   });
 });
 
-/* Bandcamp players */
+/* Bandcamp players: nothing is requested from Bandcamp until the button is clicked */
 var players = document.getElementById('players');
-if (players) RELEASES.forEach(function (r) {
-  var src = 'https://bandcamp.com/EmbeddedPlayer/album=' + r[1] + '/size=large/bgcol=22151b/linkcol=f49ac1/tracklist=false/';
-  players.appendChild(el('iframe', { src: src, title: r[0], loading: 'lazy', seamless: '' }));
-});
+if (players) {
+  var loadBtn = el('button', { type: 'button', class: 'ghost', text: 'Load players' });
+  var loadBox = el('div', { class: 'load-players' }, [loadBtn, el('p', { text: 'Loads the players from Bandcamp, which then receives your IP address and may set cookies.' })]);
+  players.appendChild(loadBox);
+  loadBtn.addEventListener('click', function () {
+    players.innerHTML = '';
+    RELEASES.forEach(function (r) {
+      var src = 'https://bandcamp.com/EmbeddedPlayer/album=' + r[1] + '/size=large/bgcol=22151b/linkcol=f49ac1/tracklist=false/';
+      players.appendChild(el('iframe', { src: src, title: r[0], loading: 'lazy', seamless: '' }));
+    });
+  });
+}
 
 /* Discography */
 var disco = document.getElementById('disco');
@@ -79,7 +111,7 @@ renderDisco();
 /* Next upcoming date on the home page */
 var nd = document.getElementById('next-date');
 if (nd) {
-  var up = EVENTS.filter(function (e) { return e[3] === 'upcoming'; }).pop();
+  var up = EVENTS.filter(isUpcoming).sort(function (a, b) { return lastDay(a) < lastDay(b) ? -1 : 1; })[0];
   if (up) {
     nd.appendChild(el('small', { text: 'Next' }));
     nd.appendChild(el('b', { text: up[1] + ' ' + up[0] }));
