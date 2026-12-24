@@ -136,6 +136,18 @@ discoToggle.addEventListener('click', function () { discoAll = !discoAll; render
 renderDisco();
 }
 
+/* Next upcoming date on the home page */
+var nd = document.getElementById('next-date');
+if (nd) {
+  var up = EVENTS.filter(isUpcoming).sort(function (a, b) { return lastDay(a) < lastDay(b) ? -1 : 1; })[0];
+  if (up) {
+    nd.appendChild(el('small', { text: 'Next' }));
+    nd.appendChild(el('b', { text: up[1] + ' ' + up[0] }));
+    nd.appendChild(linked(up[2], up[3]));
+    nd.hidden = false;
+  }
+}
+
 /* Front page: three dates. Upcoming ones first, soonest on top, then the most recent past ones */
 var latest = document.getElementById('latest');
 if (latest) {

@@ -235,6 +235,11 @@ footer .row { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .card .thumb { margin-bottom: 8px; }
 .card h3 { margin: 0; font-size: 19px; font-weight: 400; line-height: 1.2; transition: color .2s ease; }
 .card:hover h3 { color: var(--accent); }
+.next-date { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; padding: 18px 0; border-block: 1px solid var(--line); font-family: var(--display); }
+.next-date[hidden] { display: none; }
+.next-date small { font-size: 14px; color: var(--ink-mute); }
+.next-date b { font-weight: 500; font-size: 18px; }
+.next-date span { color: var(--ink-soft); font-size: 17px; }
 .teaser { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px; align-items: center; }
 @media (max-width: 700px) { .teaser { grid-template-columns: 1fr; } }
 .teaser img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 80% 30%; border-radius: 0; }
@@ -314,8 +319,8 @@ footer a:hover { color: var(--accent); }
 .load-players p { margin: 4px 0 0; font-size: 15px; color: var(--ink-mute); }
 
 /* Links inside the dates */
-.year li a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
-.year li a:hover { color: var(--accent); }
+.year li a, .next-date a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
+.year li a:hover, .next-date a:hover { color: var(--accent); }
 
 /* Front page: a landing page. One picture, one sentence, three dates */
 .front { padding-block: 40px 72px; }
