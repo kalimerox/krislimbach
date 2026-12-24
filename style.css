@@ -233,11 +233,6 @@ footer .row { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .card .thumb { margin-bottom: 8px; }
 .card h3 { margin: 0; font-size: 19px; font-weight: 400; line-height: 1.2; transition: color .2s ease; }
 .card:hover h3 { color: var(--accent); }
-.next-date { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; padding: 18px 0; border-block: 1px solid var(--line); font-family: var(--display); }
-.next-date[hidden] { display: none; }
-.next-date small { font-size: 14px; color: var(--ink-mute); }
-.next-date b { font-weight: 500; font-size: 18px; }
-.next-date span { color: var(--ink-soft); font-size: 17px; }
 .teaser { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px; align-items: center; }
 @media (max-width: 700px) { .teaser { grid-template-columns: 1fr; } }
 .teaser img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 80% 30%; border-radius: 0; }
@@ -317,22 +312,23 @@ footer a:hover { color: var(--accent); }
 .load-players p { margin: 4px 0 0; font-size: 15px; color: var(--ink-mute); }
 
 /* Links inside the dates */
-.year li a, .next-date a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
-.year li a:hover, .next-date a:hover { color: var(--accent); }
+.year li a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
+.year li a:hover { color: var(--accent); }
 
-/* Front page: text first, one modest picture */
-.front { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 64px; align-items: start; padding-block: 64px 96px; }
-.front h1 { margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.05; }
-.intro { margin: 12px 0 40px; max-width: 34ch; font-size: clamp(20px, 2vw, 26px); line-height: 1.4; font-weight: 300; color: var(--ink-soft); }
-.front .next-date { margin-bottom: 40px; }
-.selected { margin: 0 0 24px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.selected li { border-bottom: 1px solid var(--line); }
-.selected a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px; padding-block: 14px; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: clamp(20px, 2vw, 26px); line-height: 1.2; }
-.selected span { font-size: 15px; color: var(--ink-mute); }
-.selected a:hover { color: var(--accent); }
-.front-img { margin: 0; position: sticky; top: 96px; }
-.front-img img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 22% 50%; background: var(--panel); }
-@media (max-width: 800px) { .front { grid-template-columns: minmax(0, 1fr); padding-block: 40px 64px; } .front-img { position: static; } .front-img img { aspect-ratio: 3 / 2; } .intro { margin-bottom: 28px; } }
+/* Front page: a landing page. One picture, one sentence, three dates */
+.front { padding-block: 40px 72px; }
+.front-img { margin: 0; }
+.front-img img { width: auto; height: auto; max-height: 58vh; }
+.front-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 64px; align-items: start; margin-top: 40px; }
+.intro { margin: 0; max-width: 34ch; font-family: var(--body); font-size: clamp(19px, 1.7vw, 23px); line-height: 1.45; font-weight: 300; color: var(--ink-soft); text-wrap: pretty; }
+.latest { margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+.latest li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 16px; }
+.latest li + li { margin-top: 12px; }
+.latest time { font-family: var(--display); font-size: 15px; line-height: 1.6; color: var(--ink-mute); }
+.latest a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
+.latest a:hover { color: var(--accent); }
+@media (max-width: 800px) { .front { padding-block: 24px 56px; } .front-text { grid-template-columns: minmax(0, 1fr); margin-top: 28px; } }
+@media (max-width: 420px) { .latest li { grid-template-columns: minmax(0, 1fr); gap: 0; } }
 
 /* Archive */
 .finder { display: grid; gap: 20px; margin-bottom: 32px; }

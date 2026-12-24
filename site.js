@@ -136,16 +136,17 @@ discoToggle.addEventListener('click', function () { discoAll = !discoAll; render
 renderDisco();
 }
 
-/* Next upcoming date on the home page */
-var nd = document.getElementById('next-date');
-if (nd) {
-  var up = EVENTS.filter(isUpcoming).sort(function (a, b) { return lastDay(a) < lastDay(b) ? -1 : 1; })[0];
-  if (up) {
-    nd.appendChild(el('small', { text: 'Next' }));
-    nd.appendChild(el('b', { text: up[1] + ' ' + up[0] }));
-    nd.appendChild(linked(up[2], up[3]));
-    nd.hidden = false;
-  }
+/* Front page: three dates. Upcoming ones first, soonest on top, then the most recent past ones */
+var latest = document.getElementById('latest');
+if (latest) {
+  var byDay = function (a, b) { return lastDay(a) < lastDay(b) ? -1 : 1; };
+  var soon = EVENTS.filter(isUpcoming).sort(byDay).slice(0, 3);
+  var past = EVENTS.filter(function (e) { return !isUpcoming(e); }).sort(byDay).reverse();
+  soon.concat(past).slice(0, 3).forEach(function (e) {
+    var txt = linked(e[2], e[3]);
+    if (isUpcoming(e)) txt.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
+    latest.appendChild(el('li', {}, [el('time', { text: e[1] + ' ' + e[0] }), txt]));
+  });
 }
 
 /* Archive page: works, releases and dates in one list, with filters and search */
@@ -212,15 +213,4 @@ if (full) {
   window.addEventListener('hashchange', fromHash);
   box.addEventListener('input', draw);
   fromHash();
-}
-
-/* Front page: the picture follows the work under the pointer or focus */
-var front = document.getElementById('front-img');
-if (front) {
-  var first = front.getAttribute('src');
-  document.querySelectorAll('.selected a').forEach(function (a) {
-    var show = function () { front.src = a.getAttribute('data-img'); }, back = function () { front.src = first; };
-    a.addEventListener('mouseenter', show); a.addEventListener('focus', show);
-    a.addEventListener('mouseleave', back); a.addEventListener('blur', back);
-  });
 }
