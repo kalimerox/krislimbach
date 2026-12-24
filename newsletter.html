@@ -77,6 +77,16 @@
       s.src = 'https://sibforms.com/forms/end-form/build/main.js';
       document.body.appendChild(s);
     }
+    /* Brevo's script does not check the address itself, so stop a wrong one here */
+    var field = document.getElementById('EMAIL'), error = form.querySelector('.entry__error');
+    window.addEventListener('submit', function (e) {
+      var v = field.value.trim();
+      if (e.target !== form || !v || /^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(v)) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      error.textContent = window.EMAIL_INVALID_MESSAGE;
+      field.focus();
+    }, true);
+    field.addEventListener('input', function () { error.textContent = ''; });
     form.addEventListener('focusin', load);
     form.addEventListener('pointerdown', load);
   })();
