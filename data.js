@@ -97,7 +97,7 @@ var EVENTS = [
   ['2016','15/17 Dec','The Lost Color, screening and live performance at Licht Media Art Festival Friesland (NL)'],
   ['2016','9 Nov','The Lost Color at MEM Experimental Arts Festival, Bilbao'],
   ['2016','4/6 Nov','Tape workshop “Obscure Tape Releases”, Centro Negra, Blanca'],
-  ['2016','7 Oct','Concert with Agente Costura, Rieko Okuda & Hopek Quirin at DAT Festival'],
+  ['2016','7 Oct','Concert with Agente Costura and Rieko Okuda at DAT Festival'],
   ['2016','Sep','KAP HOORN, performance by KOIKATE feat. Daniel Hinojo / Kris Limbach, Theaterdiscounter Berlin'],
   ['2016','2/4 Sep','The Lost Color at INTERFERENCE Light Art Festival, Tunis'],
   ['2016','20 Aug','Radio On with Coco, Rinus van Alebeek and Adrian Shephard'],
