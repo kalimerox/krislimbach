@@ -321,3 +321,22 @@ footer a:hover { color: var(--accent); }
 /* Links inside the dates */
 .year li a, .next-date a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
 .year li a:hover, .next-date a:hover { color: var(--accent); }
+
+/* Newsletter (Brevo form in the style of the site; Brevo's own CSS is not loaded) */
+.nl { max-width: 560px; }
+.nl-intro { margin: 0 0 28px; font-size: 22px; line-height: 1.4; }
+.nl .entry__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.nl-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.nl-row .entry__field { flex: 1 1 240px; }
+.nl #EMAIL { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--ink-faint); border-radius: 0; background: var(--panel); color: var(--ink); font-family: var(--display); font-size: 16px; }
+.nl #EMAIL::placeholder { color: var(--ink-mute); opacity: 1; }
+.nl .sib-form-block__button { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border: 1px solid var(--accent); border-radius: 0; background: transparent; color: var(--accent); font-family: var(--display); font-size: 16px; cursor: pointer; }
+.nl .sib-form-block__button:hover { background: var(--accent); color: var(--bg); }
+.nl .sib-form-block__button svg { width: 14px; height: 14px; fill: currentColor; }
+.nl .sib-hide-loader-icon, .nl .input--hidden { display: none !important; }
+.nl .entry__error { display: none; margin-top: 10px; font-family: var(--display); font-size: 15px; color: var(--accent); }
+.nl .entry__error:not(:empty) { display: block; }
+.nl .sib-form-message-panel { display: none; margin: 0 0 20px; padding: 14px 16px; border: 1px solid var(--accent); font-family: var(--display); font-size: 16px; }
+.nl .sib-form-message-panel--active { display: block; }
+.nl-note { margin: 18px 0 0; font-size: 15px; color: var(--ink-mute); }
+.nl-block { padding-top: 0; scroll-margin-top: 80px; }
