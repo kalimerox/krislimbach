@@ -21,10 +21,10 @@ var WORKS = [
   ['The Last Minute Of', 'annual series', 'the-last-minute-of.html', 'sound'],
   ['The February Tapes', 'tapes', 'february-tapes.html', 'sound'],
   ['Sonic Landscape Interventions', 'sound art', 'sonic-landscape-interventions.html', 'sound'],
-  ['Sound for John Bock', 'scores, sound and performance', 'john-bock.html', 'sound film'],
   ['Sound for film', 'sound design and mix', 'sound-for-film.html', 'sound film'],
   ['T.A.T.V.', 'expanded television festival', 'tatv.html', 'curating'],
   ['emitter micro', 'label and festival', 'emitter-micro.html', 'curating'],
+  ['With John Bock', 'music and performance, since 2007', 'john-bock.html', 'sound film'],
   ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
   ['Workshops', 'workshops', 'workshops.html', 'teaching']
 ];
