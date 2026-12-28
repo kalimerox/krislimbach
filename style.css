@@ -476,3 +476,18 @@ body { font-size: 16px; }
 
 .portraits { margin: 0; }
 .portraits figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-mute); }
+
+/* T.A.T.V. posters: one row of equal height, click for the full size */
+.posters-all { grid-column: 1 / -1; min-width: 0; }
+.posters-all ul { display: flex; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.posters-all li { min-width: 0; }
+.posters-all a { color: var(--ink-mute); text-decoration: none; font-size: 13px; line-height: 1.4; }
+.posters-all a:hover { color: var(--accent); }
+.posters-all img { width: 100%; height: auto; margin-bottom: 8px; }
+.posters-all .credits { margin-top: 14px; }
+@media (max-width: 800px) { .posters-all ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; } .posters-all li:last-child { grid-column: 1 / -1; } }
+
+/* Front page: note while the site is being updated. To remove it, delete the span "progress" in index.html */
+.brand-line { display: flex; align-items: baseline; gap: 8px; }
+.brand-line .brand { width: auto; }
+.progress { font-size: 14px; color: var(--ink-mute); }

@@ -245,7 +245,8 @@ var DISCO = [
 var FRONT = [
   ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],
   ['img/ohnmacht-still-4.jpg', 'Two women hold each other in a scrapyard in evening sun', 'Ohnmacht', 'ohnmacht.html'],
-  ['img/front-tatv.jpg', 'Double exposure: Kris Limbach at the controls, a brick wall, a hand on a laptop with the label Frank Bretschneider', 'T.A.T.V.', 'tatv.html'],
+  ['img/front-full-album.jpg', 'Cover of Full Album, a dark landscape in blue with the title at the bottom', 'Full Album', 'full-album.html'],
+  ['img/tatv-6-control.jpg', 'Control desk of T.A.T.V. 6 with cameras and screens in the Galiläakirche, a performer on stage', 'T.A.T.V. 6', 'tatv.html'],
   ['img/front-vertical-movements.jpg', 'Hands on cables and small devices between candles, a laptop in front', 'Vertical Movements', 'vertical-movements.html', 'photo: Victoria Manjón-Cabeza'],
   ['img/lost-color-landscape.jpg', 'A woman in white standing in a burnt landscape, mountains in the haze', 'The Lost Color', 'the-lost-color.html'],
   ['img/ployz-shelter.jpg', 'Live performance in a dark church, a projected shape above', 'Feedback for the last Shelter, with Ployz', 'feedback-for-the-last-shelter.html'],
