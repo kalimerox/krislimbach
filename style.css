@@ -361,7 +361,7 @@ footer a:hover { color: var(--accent); }
 
 /* Newsletter (Brevo form in the style of the site; Brevo's own CSS is not loaded) */
 .nl { max-width: 560px; }
-.nl-intro { margin: 0 0 28px; font-size: 22px; line-height: 1.4; }
+
 .nl .entry__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .nl-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .nl-row .entry__field { flex: 1 1 240px; }
@@ -540,3 +540,4 @@ body { font-size: 16px; }
 .more-works a { color: var(--ink-soft); text-decoration: none; }
 .more-works a:hover { color: var(--accent); }
 @media (max-width: 700px) { .works { padding-block: 0 64px; } .featured { grid-template-columns: minmax(0, 1fr); gap: 36px; } .featured b { font-size: 19px; } .more-works { margin-top: 48px; } }
+.nl .nl-intro { margin: 0 0 20px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
