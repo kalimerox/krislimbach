@@ -14,21 +14,21 @@ var FEATURED = [
   ['Feedback for the last Shelter', 'Live audiovisual performance with Ployz', 'feedback-for-the-last-shelter.html', 'img/ployz-shelter.jpg', 'Kris Limbach and Ployz on a dark stage under a large projection', '50% 100%']
 ];
 
-/* WORKS: [title, kind, page, filters]   shown at the top of the archive */
+/* WORKS: [title, kind, page, filters, 'archive only' (optional: finished projects, not in the list on the front page)]   shown at the top of the archive */
 var WORKS = [
   ['Ohnmacht', 'experimental feature film', 'ohnmacht.html', 'film'],
   ['The Lost Color', 'feature film', 'the-lost-color.html', 'film'],
   ['Music for Dysfunctional Airports', 'film', 'music-for-dysfunctional-airports.html', 'film'],
   ['Feedback for the last Shelter', 'collaboration with Ployz, audiovisual performance', 'feedback-for-the-last-shelter.html', 'live'],
   ['Performance for film and tapes', 'live, Super 8 and tape', 'film-and-tapes.html', 'live film'],
-  ['Secret Shots', 'duo project with Scott Sinclair, audiovisual performance', 'secret-shots.html', 'live'],
-  ['Panoptik', 'audiovisual performance', 'panoptik.html', 'live'],
+  ['Secret Shots', 'duo project with Scott Sinclair, audiovisual performance', 'secret-shots.html', 'live', 'archive only'],
+  ['Panoptik', 'audiovisual performance', 'panoptik.html', 'live', 'archive only'],
   ['Vertical Movements', 'multichannel composition and performance', 'vertical-movements.html', 'sound live'],
   ['begin _if_ ()', 'series of compositions', 'begin-if.html', 'sound'],
   ['Full Album', 'solo album', 'full-album.html', 'sound'],
   ['The Last Minute Of', 'annual series', 'the-last-minute-of.html', 'sound'],
   ['The February Tapes', 'tapes', 'february-tapes.html', 'sound'],
-  ['Sonic Landscape Interventions', 'sound art', 'sonic-landscape-interventions.html', 'sound'],
+  ['Sonic Landscape Interventions', 'sound art', 'sonic-landscape-interventions.html', 'sound', 'archive only'],
   ['Sound for film', 'sound design and mix', 'sound-for-film.html', 'sound film'],
   ['T.A.T.V.', 'expanded television festival', 'tatv.html', 'curating'],
   ['emitter micro', 'label and festival', 'emitter-micro.html', 'curating'],

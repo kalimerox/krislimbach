@@ -217,7 +217,7 @@ if (featured) {
     featured.appendChild(el('li', {}, [el('a', { href: w[2] }, [el('img', { src: w[3], alt: w[4], loading: 'lazy', style: 'object-position: ' + (w[5] || '50% 50%') }), el('b', { text: w[0] }), el('span', { text: w[1] })])]));
   });
   var more = document.getElementById('more-works');
-  WORKS.filter(function (w) { return !FEATURED.some(function (f) { return f[2] === w[2]; }); }).forEach(function (w) {
+  WORKS.filter(function (w) { return !w[4] && !FEATURED.some(function (f) { return f[2] === w[2]; }); }).forEach(function (w) {
     more.appendChild(el('a', { href: w[2], text: w[0] }));
   });
 }
