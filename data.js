@@ -250,7 +250,7 @@ var DISCO = [
   ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
 ];
 
-/* Front page: one of these pictures per visit. File, description, work, page */
+/* Front page: one of these pictures per month. File, description, work, page */
 var FRONT = [
   ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],
   ['img/ohnmacht-still-3.jpg', 'Stacked car wrecks at night in blue light', 'Ohnmacht', 'ohnmacht.html'],

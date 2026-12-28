@@ -438,6 +438,7 @@ body { font-size: 16px; }
 /* The Last Minute Of, playing */
 .listen { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .listen button + a { color: var(--ink-soft); text-decoration-color: var(--ink-faint); }
-.front-img.playing img, .front-img.playing figcaption { display: none; }
+.front-img.playing img { display: none; }
+.front-img.playing figcaption { visibility: hidden; }
 .front-img video { display: block; width: 100%; aspect-ratio: 1800 / 1213; object-fit: contain; cursor: pointer; }
 .proj-text video { display: block; width: 100%; max-width: 480px; margin-top: 24px; cursor: pointer; }

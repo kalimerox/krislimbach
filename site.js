@@ -227,12 +227,14 @@ if (full) {
   fromHash();
 }
 
-/* Front page picture: a different one on each visit, it never changes while you look */
+/* Front page picture: a new one on the first of each month, the same for everybody. Order: list FRONT in data.js, December 2026 is the first one */
 var front = document.getElementById('front-img');
 if (front) {
-  var f = FRONT[Math.floor(Math.random() * FRONT.length)];
+  var month = Number(today.slice(0, 4)) * 12 + Number(today.slice(5, 7)) - (2026 * 12 + 12);
+  var f = FRONT[((month % FRONT.length) + FRONT.length) % FRONT.length];
   front.appendChild(el('img', { src: f[0], width: '1800', height: '1213', alt: f[1] }));
-  if (f[2]) front.appendChild(el('figcaption', {}, [el('a', { href: f[3], text: f[2] })]));
+  /* the caption line is always there, so the page keeps the same height */
+  front.appendChild(el('figcaption', {}, [f[2] ? el('a', { href: f[3], text: f[2] }) : document.createTextNode('\u00a0')]));
 }
 
 /* Listen: always the newest Last Minute Of. With a video or sound file it plays on the site:
