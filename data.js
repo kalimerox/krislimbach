@@ -286,7 +286,8 @@ var COVERS = {
   '¡RE-record! A path through sonic landscapes': { id: 're-record', label: 'Radio Residue', links: [['About the sound walk', 'sonic-landscape-interventions.html']] },
   '3pr(iii)4ses': { id: '3priii4ses', label: 'earsheltering', notes: ['Kris Limbach: Zanshin Particles. Flavien Gillié: La pelouse devient jardin. Joe Stevens: Hospital waiting.'] },
   'Four Corners of the Night': { id: 'four-corners', label: 'Staaltape', player: 'album=3695872224', links: [['Staaltape', 'http://staaltape.wordpress.com/four-corners-of-the-night/']], reviews: [['Ed Pinsent, The Sound Projector, 2012', '', 'http://www.thesoundprojector.com/2012/10/24/the-european-canon-is-here/'], ['Frans de Waard, Vital Weekly 832', '', 'https://www.vitalweekly.net/number-832/']] },
-  '2(3), incomplete triptychs': { id: 'incomplete-triptychs', label: 'emitter micro', player: 'album=949459839', reviews: [['Ed Pinsent, The Sound Projector, 2013', '', 'http://www.thesoundprojector.com/2013/09/09/the-white-cube/']] }
+  '2(3), incomplete triptychs': { id: 'incomplete-triptychs', label: 'emitter micro', player: 'album=949459839', reviews: [['Ed Pinsent, The Sound Projector, 2013', '', 'http://www.thesoundprojector.com/2013/09/09/the-white-cube/']] },
+  'A Fragment of a dream reminds me': { id: 'reward-lost-puppy', label: 'self-published' }
 };
 
 /* About page: one of these portraits per month. File, description, photographer, part of the picture to show */
