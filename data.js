@@ -56,7 +56,6 @@ var EVENTS = [
   ['2024','8 Sep','Vertical Movements with Rieko Okuda & Romain Bertheau at Organ Sequences, Taborkirche, Berlin'],
   ['2024','21 Jun','Vertical Movements, performance at ROTA Festival, Blanca (ES)'],
   ['2024','17 May','Duo Kris Limbach & Martin Rezny at Multiversal'],
-  ['2024','18 Feb','“Please Find Beauty Now” on Resonances of Resistance, compilation for Gaza, Republica Iberica Ruidista, Murcia', { 'Resonances of Resistance': 'https://republicaibericaruidista.bandcamp.com/track/please-find-beauty-now' }],
   ['2024','19 Jan','Festival of the Smallest'],
   ['2023','10 Nov','Solo at Kühlspot, with Eli Wallace and Drew Wesley'],
   ['2023','29 Oct','Solo at Organ Sequences X, Taborkirche, with Romain C. Bertheau, Emilio Gordoa, Pablo Lienhard and Tizia Zimmermann'],
@@ -157,7 +156,6 @@ var EVENTS = [
   ['2014','5 Sep','Film manipulation at Big Screen Brutals, Berlin'],
   ['2014','18/19 Jul','Workshop “Improvising on Film” at Liebig12', { 'Liebig12': 'https://liebig12.net/improvising-on-film-a-d-i-y-approach-to-cinema-by-kris-limbach/' }],
   ['2014','21 Jun','AADK Sonora, installation and exhibition at Centro Negra'],
-  ['2014','26 May','“Last Minute 13” on Microtopies 2014, compilation by Gràcia Territori Sonor, Barcelona', { 'Microtopies 2014': 'https://graciaterritorisonor.bandcamp.com/track/last-minute-13' }],
   ['2014','May','Residency at SONM, Murcia (its archive is now at Las Naves, Valencia) and AADK, with performances in Murcia and Madrid', { 'SONM': 'https://web.archive.org/web/20150217041736/http://www.sonm.es/index.php/en/proyectos/residents-researchers/233-kris-limbach', 'Las Naves': 'https://supersonic.lasnaves.com/index.php/es/' }],
   ['2014','Apr','Panoptik on tour with Pierce Warnecke and Yair Elazar Glotman: Poitiers, Paris, Nice, Marseille', { 'Poitiers': 'https://lieumultiple.org/7157/panoptic/', 'Paris': 'http://antonmobin.blogspot.com/2014/04/emitter-av-plateforme-paris.html', 'Nice': 'https://www.magmalemag.com/457/les-rendez-vous-du-hublot' }],
   ['2014','3 Apr','Dark Stations: Kim Cascone, Hopek Quirin & Kris Limbach at Taborkirche'],
@@ -167,7 +165,6 @@ var EVENTS = [
   ['2014','1 Mar','trans e missions: drei duos at Liebig12, duo with Pierce Warnecke, with Seiji Morimoto & Makoto Oshiro and Paul Roth & Ian Douglas-Moore', { 'trans e missions: drei duos': 'https://emittermicro.wordpress.com/2014/02/19/trans-e-missions-liebig12-01-03-2014/' }],
   ['2013','1 Nov','Solo at Tiefgrund, Salon Bruit'],
   ['2013','20 Oct','Dark Stations with Kim Cascone, Hopek Quirin & Kris Limbach at Taborkirche', { 'Dark Stations': 'https://www.digitalinberlin.de/kim-cascone-dark-station-tabor-kirche-berlin-2013/' }],
-  ['2013','13 Sep','“Owles Wispering”, field recording from Healdsburg, California, for the sound museum of silence, part of Sonic Landscape Interventions', { 'Sonic Landscape Interventions': 'sonic-landscape-interventions.html', 'sound museum of silence': 'https://below20.bandcamp.com/track/033-owles-wispering' }],
   ['2013','12 Sep','Solo at Sucked Orange'],
   ['2013','24 Jul','Panoptik with “Paradigm Shift” at KW Berlin, on the same evening Transforma (Luke Bennett, Baris Hasselbach, Simon Krahl) & Yro with “Asynthome”, FEED series curated by Nick Meehan', { 'KW Berlin': 'https://www.kw-berlin.de/en/transforma-panoptik-feed-072413/' }],
   ['2013','19 Jun','Sound Inspectors live at Naherholung Sternchen, Berlin, with Jochen Arbeit, Anthony Donovan, Hopek Quirin, Thomas Zunk, Rinus van Alebeek and Pierce Warnecke', { 'Sound Inspectors': 'https://www.digitalinberlin.de/sound-inspectors-naherholung-sternchen-berlin-2013/' }],
@@ -245,6 +242,38 @@ var DISCO = [
   ['For Egypt', 'Anton Mobin & kx-second lost Puppy Revolte · on International Email Audio Art Project Vol. 9 · various artists · 2011', 'https://archive.org/details/InternationalEmailAudioArtProjectVolume9'],
   ['Contrasts', 'Anton Mobin & second lost puppy revolte · on International Email Audio Art Project Vol. 5 · various artists · 2010', 'http://archive.org/details/InternationalEmailAudioArtProjectVolume5'],
   ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
+];
+
+// Interviews and recordings, shown near the end of the archive: ['title', 'details', 'year', 'link'], newest first.
+var INTERVIEWS = [
+  ['Electronic Tuesday', 'Radio 1 Prague · one hour, on Mixcloud', '2026', 'https://www.mixcloud.com/Radio1Prague/electronic-tuesday-16-06-2026-kris-limbach-interview/'],
+  ['Extra! Charla con Kris Limbach', 'with Edu Comelles, Audiotalaia · in Spanish, video', '2021', 'https://www.youtube.com/watch?v=gnJ1sXmqqyY'],
+  ['Entrevista con Kris Limbach', 'by Sergio Sánchez, Sul Ponticello · in Spanish', '2018', 'https://3epoca.sulponticello.com/entrevista-con-kris-limbach/'],
+  ['Saturday Evening Live with Coco and Kris Limbach', 'Radio On Berlin', '2016', 'https://www.radio-on-berlin.com/saturday-evening-live-with-coco-and-kris-limbach/'],
+  ['Toeval is het gereedschap van Kris Limbach', 'Gonzo Circus #130 · in Dutch', '2015', 'https://www.gonzocircus.com/magazine/toeval-is-het-gereedschap-van-kris-limbach/']
+];
+var RECORDINGS = [
+  ['Feedback for the last Shelter', 'with Ployz · live at T.A.T.V. #6 · video', '2026', 'https://www.youtube.com/watch?v=soLKqLcRKGQ'],
+  ['Rota VII', 'Al Darrax · on Mixcloud', '2024', 'https://www.mixcloud.com/Aldarrax/rota-vii_kris-limbach/'],
+  ['Please Find Beauty Now', 'on Resonances of Resistance, compilation for Gaza · Republica Iberica Ruidista', '2024', 'https://republicaibericaruidista.bandcamp.com/track/please-find-beauty-now'],
+  ['Vertical Movements', 'live at Taborkirche, Berlin · on SoundCloud', '2023', 'https://soundcloud.com/emitter19/vertical-movements-at-taborkirche-stereo-render-session-2023-11-18-1509'],
+  ['Improvisation at Flaschenpost vol. 2', 'with Mizuki Ishikawa · video', '2023', 'https://www.youtube.com/watch?v=Ky7GZT8AzKg'],
+  ['Zero Coherence', 'with Liz Kosack · live at T.A.T.V. #3.5, Liebig12 · video', '2022', 'https://www.youtube.com/watch?v=KiN5xbQM2hA'],
+  ['String trio', 'with Jochen Arbeit & Hopek Quirin · live at T.A.T.V. #3, Ausland · video', '2022', 'https://www.youtube.com/watch?v=x-WHCWgui0o'],
+  ['Samhain', 'live at Samhain Festival, Blanca · on Bandcamp', '2021', 'https://vultureculturelabel.bandcamp.com/track/samhain'],
+  ['T.A.T.V. #2', 'with Rieko Okuda & Hopek Quirin · live at Ausland · video', '2021', 'https://www.youtube.com/watch?v=wokWVEWX310'],
+  ['Experimentik #40', 'with Rinus van Alebeek · video', '2021', 'https://www.youtube.com/watch?v=oupL54Z39mQ'],
+  ['#RuidoVirico_05', 'with Hopek Quirin & Rieko Okuda · streaming festival by Audiotalaia', '2020', 'http://www.audiotalaia.net/2020/04/ruidovirico05.html'],
+  ['T.A.T.V. 1', 'with Agente Costura · live at Ausland · video', '2020', 'https://www.youtube.com/watch?v=tPG4_cJ9uzY'],
+  ['Performance for film and tapes', 'excerpt, IN-SONORA, La Casa Encendida, Madrid · video', '2018', 'https://www.youtube.com/watch?v=bFvFd_CAcZg'],
+  ['Solo at Geyger Art Gallery', 'film and tapes · video', '2017', 'https://www.youtube.com/watch?v=Kevtev1xrs4'],
+  ['Loopsider III', 'performance for film and tapes · video', '2015', 'https://www.youtube.com/watch?v=cCq-4RdlbJw'],
+  ['Last Minute 13', 'on Microtopies 2014, compilation by Gràcia Territori Sonor, Barcelona', '2014', 'https://graciaterritorisonor.bandcamp.com/track/last-minute-13'],
+  ['Owles Wispering', 'field recording from Healdsburg, California · sound museum of silence', '2013', 'https://below20.bandcamp.com/track/033-owles-wispering'],
+  ['Incidencia Sonora', 'live in Madrid · video', '2012', 'https://www.youtube.com/watch?v=vNaQLj-Rg0s'],
+  ['two rooms', 'with Pierce Warnecke · Das kleine Fieldrecordings Festival, Berlin · video', '2012', 'https://www.youtube.com/watch?v=ambUAkH6Iyo'],
+  ['Live at KuLe', 'with Anton Mobin & Julian Bonequi · excerpt, video', '2012', 'https://www.youtube.com/watch?v=RFuBSoRl414'],
+  ['Older sounds', 'on SoundCloud', '', 'https://soundcloud.com/emitter19']
 ];
 
 /* Mastering for other artists, newest first. Shows only at the end of the archive, never under releases. Title, artists and label, year, link */
