@@ -511,3 +511,12 @@ body { font-size: 16px; }
 .clippings { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; margin-top: 24px; }
 .clippings .clipping { flex: 1 1 100%; margin-top: 0; }
 .clippings .clipping.page { flex: 0 1 300px; }
+/* Archive, releases: title, label, then the year, small */
+.rel-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.rel-line > span { font-size: 14px; color: var(--ink-mute); }
+.rel-line > small { font-size: 11px; color: var(--ink-mute); }
+.year .rel-line > small { display: none; }
+.rel-lines { margin: 0; padding: 0; list-style: none; }
+.rel-lines li { padding-block: 12px; border-bottom: 1px solid rgba(246,237,240,.14); }
+.rel-line a { color: var(--ink); text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
+.rel-line a:hover { color: var(--accent); }

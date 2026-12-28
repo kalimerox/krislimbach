@@ -232,7 +232,9 @@ if (full) {
       var c = COVERS[title]; if (c) url = 'releases.html#' + c.id;
       var a = url ? el('a', { href: url, text: title }) : el('span', { text: title });
       if (/^https?:/.test(url || '')) { a.target = '_blank'; a.rel = 'noopener'; }
-      return el('span', {}, [a, el('small', { text: credits ? ' ' + credits : '' })]);
+      /* title, label, then the year, small. Without a cover entry the credits stand in for the label */
+      var label = (c && c.label) || (c ? '' : credits.replace(new RegExp('( ·|,) ' + year + '$'), ''));
+      return el('span', { class: 'rel-line' }, [a].concat(label ? [el('span', { text: label })] : [], title.slice(-4) === year ? [] : [el('small', { text: year })]));
     } });
   }
   DISCO.forEach(function (d) {
@@ -256,7 +258,11 @@ if (full) {
       return el('li', { class: 'work' }, [el('a', { href: w[2], text: w[0] }), el('small', { text: w[1] })]);
     }));
     var years = entries.map(function (e) { return e.year; }).filter(function (y, i, a) { return a.indexOf(y) === i; }).sort().reverse();
-    years.forEach(function (y) {
+    if (current === 'release') {
+      var list = [];
+      years.forEach(function (y) { entries.forEach(function (e) { if (e.year === y && hit(e.year + ' ' + e.when + ' ' + e.text, e.kinds)) list.push(el('li', {}, [e.node()])); }); });
+      if (list.length) full.appendChild(el('ul', { class: 'rel-lines' }, list));
+    } else years.forEach(function (y) {
       group(y, entries.filter(function (e) { return e.year === y && hit(e.year + ' ' + e.when + ' ' + e.text, e.kinds); }).map(function (e) {
         var n = e.node(); if (e.soon) n.appendChild(el('em', { class: 'soon', text: 'upcoming' }));
         return el('li', {}, [el('time', { text: e.when }), n]);
