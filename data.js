@@ -275,11 +275,13 @@ var COVERS = {
   'Music for Dysfunctional Airports': { id: 'super-sensor', label: 'Super Sensor', links: [['About the film', 'music-for-dysfunctional-airports.html']] },
   'Live at Plateforme Paris 21.04.2014': { id: 'plateforme-paris', label: 'amp-recs', year: '2016' },
   'PARAL-LEL': { id: 'paral-lel', label: 'Classwar Karaoke' },
+  'The Don Don': { id: 'the-don-don', label: 'Classwar Karaoke' },
   '21': { id: '21', label: 'amp-recs', year: '2014' },
   'Kein Zurück!': { id: 'kein-zurueck', label: 'Staalplaat', player: 'album=112285236', links: [['Review: Vital Weekly 898, on modisti', 'http://modisti.com/13/2013/09/17/vital-weekly-898/']] },
   'Hopek Quirin, Anton Mobin & Kris Limbach': { id: 'quirin-mobin-limbach', label: 'emitter micro', player: 'album=3623393236', links: [['Review: Vital Weekly 884', 'http://www.vitalweekly.net/884.html']] },
   '9th result of the double-deaf experiment with bubbles': { id: '9-paral-lel', label: 'Classwar Karaoke', year: '2013' },
   'Sonic Landscape Interventions': { id: 'sonic-landscape-box', label: 'Rumsti Pumsti', notes: ['Each box and object is different.'], links: [['About the sound walk', 'sonic-landscape-interventions.html']] },
+  '¡RE-record! A path through sonic landscapes': { id: 're-record', label: 'Radio Residue', links: [['About the sound walk', 'sonic-landscape-interventions.html']] },
   '3pr(iii)4ses': { id: '3priii4ses', label: 'earsheltering', notes: ['Kris Limbach: Zanshin Particles. Flavien Gillié: La pelouse devient jardin. Joe Stevens: Hospital waiting.'] },
   'Four Corners of the Night': { id: 'four-corners', label: 'Staaltape', player: 'album=3695872224', links: [['Staaltape', 'http://staaltape.wordpress.com/four-corners-of-the-night/']] },
   '2(3), incomplete triptychs': { id: 'incomplete-triptychs', label: 'emitter micro', player: 'album=949459839', links: [['Review: “The White Cube”, The Sound Projector', 'http://www.thesoundprojector.com/2013/09/09/the-white-cube/']] }
