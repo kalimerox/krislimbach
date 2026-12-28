@@ -381,3 +381,14 @@ footer a:hover { color: var(--accent); }
 .nl .sib-form-message-panel--active { display: block; }
 .nl-note { margin: 18px 0 0; font-size: 15px; color: var(--ink-mute); }
 .nl-block { padding-top: 0; scroll-margin-top: 80px; }
+
+/* Scanning tunneling microscope picture behind the front page and the archive */
+.stm { background: transparent; }
+html:has(.stm) { background: var(--bg-deep); }
+.stm::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(21,12,16,.62), rgba(21,12,16,.62)), url('img/stm.jpg') center / cover no-repeat; }
+.stm .bar { position: static; background: transparent; border-bottom: 0; }
+.stm footer { background: transparent; border-top: 0; }
+.stm .links a, .stm .filters button, .stm .finder input::placeholder, .stm .latest time, .stm .label, .stm .year li time, .stm .year li small, .stm .year h4 small, .stm footer .wrap, .stm footer a { color: var(--ink-soft); }
+.stm .links a:hover, .stm footer a:hover, .stm .filters button[aria-pressed="true"] { color: var(--accent); }
+.stm .links a[aria-current] { color: var(--ink); }
+.stm .label, .stm .archive, .stm .year { border-color: rgba(246,237,240,.22); }
