@@ -30,6 +30,7 @@ var WORKS = [
 ];
 
 var EVENTS = [
+  ['2027','30 Mar','Justine Leichtling & Kris Limbach at Cruce, arte y pensamiento contemporáneo, Madrid'],
   ['2026','25 Nov','Performance for film and tapes at Music for Cinemas, Filmrauschpalast Moabit, Berlin'],
   ['2026','3 Sep','Vertical Movements: feedback and multichannel diffusion, Richten 25', { 'Richten 25': 'https://richten25.de/events' }],
   ['2026','2 Aug','Performance for film, tapes and feedback at Donau 115', { 'Donau 115': 'https://www.donau115.de/' }],
