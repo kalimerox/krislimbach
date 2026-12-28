@@ -500,3 +500,14 @@ body { font-size: 16px; }
 .covers small { display: block; margin-top: 3px; font-size: 11px; color: var(--ink-mute); }
 .rel-text .meta { margin-bottom: 4px; }
 .rel-text .meta + small { margin: 0 0 16px; font-size: 12px; }
+.rel-review { margin-top: 24px; padding-left: 16px; border-left: 1px solid rgba(246,237,240,.3); }
+.rel-review p { margin: 0 0 6px; }
+.rel-review a { font-size: 13px; color: var(--ink-mute); text-underline-offset: 3px; }
+.rel-review a:hover { color: var(--accent); }
+/* newspaper column on The Lost Color */
+.clipping { display: block; max-width: 620px; margin-top: 24px; }
+.clipping img { display: block; width: 100%; height: auto; filter: brightness(.86); transition: filter .3s ease; }
+.clipping:hover img { filter: none; }
+.clippings { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; margin-top: 24px; }
+.clippings .clipping { flex: 1 1 100%; margin-top: 0; }
+.clippings .clipping.page { flex: 0 1 300px; }
