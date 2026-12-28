@@ -247,9 +247,10 @@ var DISCO = [
 // Interviews and recordings, shown near the end of the archive: ['title', 'details', 'year', 'link'], newest first.
 var INTERVIEWS = [
   ['Electronic Tuesday', 'Radio 1 Prague · one hour, on Mixcloud', '2026', 'https://www.mixcloud.com/Radio1Prague/electronic-tuesday-16-06-2026-kris-limbach-interview/'],
+  ['Can artistic research define the undefinable?', 'panel with Aimée Portioli (Grand River) & Satch Hoyt, moderated by Emma Lo · M.A. Symposium, Catalyst Berlin · video', '2024', 'https://www.youtube.com/watch?v=XRzkY9PyCHg'],
   ['Extra! Charla con Kris Limbach', 'with Edu Comelles, Audiotalaia · in Spanish, video', '2021', 'https://www.youtube.com/watch?v=gnJ1sXmqqyY'],
   ['Entrevista con Kris Limbach', 'by Sergio Sánchez, Sul Ponticello · in Spanish', '2018', 'https://3epoca.sulponticello.com/entrevista-con-kris-limbach/'],
-  ['Saturday Evening Live with Coco and Kris Limbach', 'Radio On Berlin', '2016', 'https://www.radio-on-berlin.com/saturday-evening-live-with-coco-and-kris-limbach/'],
+  ['Interview with Coco and Kris Limbach', 'by Adrian Shephard, Radio On Berlin · about The Lost Color', '2016', 'https://www.radio-on-berlin.com/interview-with-coco-and-kris-limbach/'],
   ['Toeval is het gereedschap van Kris Limbach', 'Gonzo Circus #130 · in Dutch', '2015', 'https://www.gonzocircus.com/magazine/toeval-is-het-gereedschap-van-kris-limbach/']
 ];
 var RECORDINGS = [
@@ -269,6 +270,7 @@ var RECORDINGS = [
   ['Solo at Geyger Art Gallery', 'film and tapes · video', '2017', 'https://www.youtube.com/watch?v=Kevtev1xrs4'],
   ['Loopsider III', 'performance for film and tapes · video', '2015', 'https://www.youtube.com/watch?v=cCq-4RdlbJw'],
   ['Last Minute 13', 'on Microtopies 2014, compilation by Gràcia Territori Sonor, Barcelona', '2014', 'https://graciaterritorisonor.bandcamp.com/track/last-minute-13'],
+  ['Vanished Shift', 'DIY Church #171 · dinner and improvisation with Pierce Warnecke, tapes, mics & circuits · radio show', '2013', 'https://archive.org/details/171DIYChurch'],
   ['Owles Wispering', 'field recording from Healdsburg, California · sound museum of silence', '2013', 'https://below20.bandcamp.com/track/033-owles-wispering'],
   ['Incidencia Sonora', 'live in Madrid · video', '2012', 'https://www.youtube.com/watch?v=vNaQLj-Rg0s'],
   ['two rooms', 'with Pierce Warnecke · Das kleine Fieldrecordings Festival, Berlin · video', '2012', 'https://www.youtube.com/watch?v=ambUAkH6Iyo'],
