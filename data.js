@@ -271,6 +271,7 @@ var RECORDINGS = [
   ['Loopsider III', 'performance for film and tapes · video', '2015', 'https://www.youtube.com/watch?v=cCq-4RdlbJw'],
   ['Last Minute 13', 'on Microtopies 2014, compilation by Gràcia Territori Sonor, Barcelona', '2014', 'https://graciaterritorisonor.bandcamp.com/track/last-minute-13'],
   ['Vanished Shift', 'DIY Church #171 · dinner and improvisation with Pierce Warnecke, tapes, mics & circuits · radio show', '2013', 'https://archive.org/details/171DIYChurch'],
+  ['Picnic Destruction Crew', 'DIY Church #165 at Picnic Radio · with Pierce Warnecke and others · radio show', '2013', 'https://archive.org/details/165DIYChurch'],
   ['Owles Wispering', 'field recording from Healdsburg, California · sound museum of silence', '2013', 'https://below20.bandcamp.com/track/033-owles-wispering'],
   ['Incidencia Sonora', 'live in Madrid · video', '2012', 'https://www.youtube.com/watch?v=vNaQLj-Rg0s'],
   ['two rooms', 'with Pierce Warnecke · Das kleine Fieldrecordings Festival, Berlin · video', '2012', 'https://www.youtube.com/watch?v=ambUAkH6Iyo'],
