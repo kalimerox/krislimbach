@@ -180,7 +180,8 @@ var EVENTS = [
   ['2012','25 Feb','Das kleine Fieldrecordings Festival, Berlin'],
   ['2012','23 Feb','With Anton Mobin, Julian Bonequi, Pierce Warnecke and Aude Françoise at KuLe, Berlin'],
   ['2011','25/27 Nov','Duo with Pierce Warnecke at the first emitter micro festival, emitter19 studios, Berlin', { 'emitter micro festival': 'https://emittermicro.wordpress.com/festival/festival-emitter-micro-2011/' }],
-  ['2011','May','Open studio and noise jams at emitter19 with Pierce Warnecke', { 'noise jams': 'https://soundcloud.com/emitter19/pierce-warnecke-christoph' }]
+  ['2011','May','Open studio and noise jams at emitter19 with Pierce Warnecke', { 'noise jams': 'https://soundcloud.com/emitter19/pierce-warnecke-christoph' }],
+  ['1993','','Founding member and drummer of the black metal band Nocte Obducta, first called Desîhra, in Mainz, until 1997', { 'Nocte Obducta': 'https://de.wikipedia.org/wiki/Nocte_Obducta' }],
 ];
 
 
