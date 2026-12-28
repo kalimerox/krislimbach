@@ -244,6 +244,7 @@ var DISCO = [
 
 /* Mastering for other artists, newest first. Shows only at the end of the archive, never under releases. Title, artists and label, year, link */
 var MASTERED = [
+  ['There’s been trouble in paradise', 'Litsa Kiousi · vinyl · mix and mastering with Hopek Quirin', '2022', 'https://www.litsakiousi.com/theres-been-trouble-in-paradise-the-vinyl-2022-2/'],
   ['Story Destroyer', 'Ian Douglas-Moore & Pär Thörn · Firework Edition Records', '2020', 'https://iandouglas-mooreprthrn.bandcamp.com/album/story-destroyer'],
   ['Temporal Fields & Delocalised Recordings', 'Hopek Quirin, Anton Mobin, Ayato and others · Middle Eight Recordings', '2019', 'https://middleeightrecordings.bandcamp.com/album/temporal-fields-delocalised-recordings-aaba-15'],
   ['Spies in Space', 'Band of Spies · Earwash Records', '2019', 'https://earwash.bandcamp.com/album/spies-in-space'],
