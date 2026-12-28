@@ -79,7 +79,7 @@ var EVENTS = [
   ['2022','11/13 Mar','T.A.T.V. #3 at Ausland, funded by Musikfonds', { 'Ausland': 'https://ausland.berlin/event/tatv3' }],
   ['2021','21 Nov','10800 Pixel at Piksel Festival, Bergen', { 'Piksel Festival': 'https://21.piksel.no/category/live-sunday/' }],
   ['2021','6/8 Nov','“Miradas Exquisitas” at Festival de Cine Gallo Pedro, Almería'],
-  ['2021','30 Sep','10800 Pixel at Samhain Festival, Blanca (live recording)', { 'live recording': 'https://vultureculturelabel.bandcamp.com/track/samhain' }],
+  ['2021','30 Sep','10800 Pixel at Samhain Festival, Blanca'],
   ['2021','Apr/May','window interface #11, micro residency at Liebig12: Pilzschaltkreise (fungus circuits)'],
   ['2021','26/28 Feb','T.A.T.V. #2, Temporary Autonomous Television, three day streaming experiment at Ausland, funded by Initiative Neue Musik Berlin', { 'Ausland': 'https://ausland.berlin/event/ttv-2-streaming' }],
   ['2021','20 Jan','Duo with Rinus van Alebeek at Experimentik'],
