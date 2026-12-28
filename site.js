@@ -34,7 +34,7 @@ var PAGES = [
   ['The Lost Color', 'the-lost-color.html'], ['Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html'], ['Ohnmacht', 'ohnmacht.html'],
   ['Vertical Movements', 'vertical-movements.html'], ['Secret Shots', 'secret-shots.html'], ['Panoptik', 'panoptik.html'], ['Ployz', 'feedback-for-the-last-shelter.html'],
   ['Performance for film and tapes', 'film-and-tapes.html'], ['performance for film and tapes', 'film-and-tapes.html'], ['T.A.T.V.', 'tatv.html'],
-  ['emitter micro', 'emitter-micro.html'], ['John Bock', 'john-bock.html']
+  ['emitter micro', 'emitter-micro.html'], ['John Bock', 'john-bock.html'], ['Hopek Quirin', 'hopek-quirin.html']
 ];
 function linked(text, links) {
   var span = el('span'), spots = [];
@@ -44,7 +44,7 @@ function linked(text, links) {
     spots.push([at, end, url]);
   }
   for (var w in links || {}) add(w, links[w]);
-  PAGES.forEach(function (p) { add(p[0], p[1]); });
+  PAGES.forEach(function (p) { if (!location.pathname.endsWith('/' + p[1])) add(p[0], p[1]); });
   spots.sort(function (a, b) { return a[0] - b[0]; });
   var pos = 0;
   spots.forEach(function (s) {
@@ -91,49 +91,93 @@ document.querySelectorAll('.vid').forEach(function (v) {
   });
 });
 
-/* Bandcamp players: nothing is requested from Bandcamp until the button is clicked */
-var players = document.getElementById('players');
-if (players) {
-  var loadBtn = el('button', { type: 'button', class: 'ghost', text: 'Load players' });
-  var loadBox = el('div', { class: 'load-players' }, [loadBtn, el('p', { text: 'Loads the players from Bandcamp, which then receives your IP address and may set cookies.' })]);
-  players.appendChild(loadBox);
-  loadBtn.addEventListener('click', function () {
-    players.innerHTML = '';
-    RELEASES.forEach(function (r) {
-      var src = 'https://bandcamp.com/EmbeddedPlayer/album=' + r[1] + '/size=large/bgcol=22151b/linkcol=f49ac1/tracklist=false/';
-      players.appendChild(el('iframe', { src: src, title: r[0], loading: 'lazy', seamless: '' }));
+/* All releases in one flat list, newest first. The parts of begin _if_ () stand alone, The Last Minute Of is one entry */
+function releaseList() {
+  var list = [];
+  DISCO.forEach(function (d) {
+    if (d[3] && d[0] === 'The Last Minute Of') return list.push({ title: d[0], credits: d[1], url: d[2], year: d[3][0][0], c: { id: 'the-last-minute-of', img: d[3][0][3] }, page: d[2] });
+    (d[3] || [d]).forEach(function (r) {
+      var c = COVERS[r[0]];
+      list.push({ title: r[0], credits: r[1], url: r[2], year: (c && c.year) || (r[1].match(/\b20\d\d\b/g) || ['']).pop(), c: c });
     });
   });
+  return list.map(function (r, i) { return [r, i]; }).sort(function (a, b) { return b[0].year - a[0].year || a[1] - b[1]; }).map(function (r) { return r[0]; });
+}
+function link(url, text) {
+  var a = el('a', { href: url, text: text });
+  if (/^https?:/.test(url)) { a.target = '_blank'; a.rel = 'noopener'; }
+  return a;
 }
 
-/* Discography */
-var disco = document.getElementById('disco');
-if (disco) {
-var discoToggle = document.getElementById('disco-toggle');
-var discoAll = false;
-function renderDisco() {
-  disco.innerHTML = '';
-  (discoAll ? DISCO : DISCO.slice(0, 8)).forEach(function (d) {
-    var t = !d[2] ? document.createTextNode(d[0]) : /^https?:/.test(d[2]) ? el('a', { href: d[2], target: '_blank', rel: 'noopener', text: d[0] }) : el('a', { href: d[2], text: d[0] });
-    if (d[3]) {
-      /* A series: the row opens to show each part with its cover */
-      var parts = el('ul', { class: 'parts' });
-      d[3].forEach(function (p) {
-        var cover = p[3] ? el('img', { src: p[3], alt: 'Cover of ' + p[0], loading: 'lazy' }) : el('div', { class: 'nocover' });
-        var link = el('a', { href: p[2], target: '_blank', rel: 'noopener' }, [cover, el('b', { text: p[0] })].concat(p[1] ? [el('span', { text: p[1] })] : []));
-        parts.appendChild(el('li', {}, [link]));
+/* Releases page: a grid of covers, each opens a panel below its row */
+var grid = document.getElementById('covers');
+if (grid) {
+  var openTile = null, panel = null;
+  var closePanel = function () {
+    if (panel) panel.remove();
+    if (openTile) openTile.setAttribute('aria-expanded', 'false');
+    panel = openTile = null;
+  };
+  var hash = function (h) { try { history.replaceState(null, '', h ? '#' + h : location.pathname); } catch (err) {} };
+  var place = function () {
+    /* after the last cover of the same row */
+    var li = openTile.parentNode, top = li.offsetTop, last = li;
+    while (last.nextElementSibling && last.nextElementSibling !== panel && last.nextElementSibling.offsetTop === top) last = last.nextElementSibling;
+    last.after(panel);
+  };
+  var openRelease = function (r, tile) {
+    var again = tile === openTile; closePanel();
+    if (again) { hash(''); return; }
+    var name = (r.c.img || 'img/rel/' + r.c.id + '.jpg');
+    var text = el('div', { class: 'rel-text' }, [el('h3', { text: r.title }), el('p', { class: 'meta', text: r.credits })]);
+    (r.c.notes || []).forEach(function (n) { text.appendChild(el('p', { text: n })); });
+    var links = el('div', { class: 'rel-links' });
+    if (r.url) links.appendChild(link(r.url, /bandcamp|archive\.org|mixcloud|freemusic|earshelt/.test(r.url) ? 'Listen' : 'Label page'));
+    (r.c.links || []).forEach(function (l) { links.appendChild(link(l[1], l[0])); });
+    text.appendChild(links);
+    if (r.c.player) {
+      var box = el('div', { class: 'rel-play' }), b = el('button', { type: 'button', class: 'ghost', text: 'Play here' });
+      box.appendChild(b); box.appendChild(el('p', { text: 'Loads the player from Bandcamp, which then receives your IP address and may set cookies.' }));
+      b.addEventListener('click', function () {
+        box.innerHTML = '';
+        box.appendChild(el('iframe', { src: 'https://bandcamp.com/EmbeddedPlayer/' + r.c.player + '/size=large/bgcol=22151b/linkcol=f49ac1/artwork=none/', title: r.title, seamless: '' }));
       });
-      var sum = el('summary', {}, [el('b', { text: d[0] }), el('span', { text: d[1] })]);
-      var more = el('a', { class: 'ghost', href: d[2], text: 'about the series' });
-      disco.appendChild(el('li', { class: 'series' }, [el('details', {}, [sum, parts, more])]));
-      return;
+      text.appendChild(box);
     }
-    disco.appendChild(el('li', {}, [el('b', {}, [t]), el('span', { text: d[1] })]));
+    var x = el('button', { type: 'button', class: 'rel-close', 'aria-label': 'Close', text: '×' });
+    x.addEventListener('click', function () { var t = openTile; closePanel(); hash(''); t.focus(); });
+    panel = el('li', { class: 'rel-panel' }, [el('img', { src: name, alt: '' }), text, x]);
+    openTile = tile; tile.setAttribute('aria-expanded', 'true');
+    place(); hash(r.c.id);
+    panel.scrollIntoView({ block: 'nearest' });
+  };
+  var rest = document.getElementById('rest'), tiles = {};
+  releaseList().forEach(function (r) {
+    if (!r.c) return rest.appendChild(el('li', {}, [el('b', {}, [r.url ? link(r.url, r.title) : document.createTextNode(r.title)]), el('span', { text: r.credits })]));
+    var inner = [el('img', { src: r.c.img || 'img/rel/' + r.c.id + '.jpg', alt: '', loading: 'lazy' }), el('b', { text: r.title }), el('span', { text: r.year })];
+    var tile = r.page ? el('a', { href: r.page }, inner) : el('button', { type: 'button', 'aria-expanded': 'false' }, inner);
+    if (!r.page) { tile.addEventListener('click', function () { openRelease(r, tile); }); tiles[r.c.id] = tile; }
+    grid.appendChild(el('li', {}, [tile]));
   });
-  discoToggle.textContent = discoAll ? 'show less' : 'all releases (' + DISCO.length + ')';
+  window.addEventListener('resize', function () { if (panel) place(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && openTile) { var t = openTile; closePanel(); hash(''); t.focus(); } });
+  var fromLink = function () { var t = tiles[decodeURIComponent(location.hash.slice(1))]; if (t && t !== openTile) { t.click(); t.scrollIntoView({ block: 'start' }); } };
+  window.addEventListener('hashchange', fromLink);
+  fromLink();
 }
-discoToggle.addEventListener('click', function () { discoAll = !discoAll; renderDisco(); });
-renderDisco();
+
+/* Collaboration page: every release and date that names this person, taken from data.js */
+var withList = document.getElementById('with-releases');
+if (withList) {
+  var who = withList.getAttribute('data-with');
+  releaseList().forEach(function (r) {
+    if ((r.title + ' ' + r.credits).indexOf(who) < 0 || !r.c) return;
+    withList.appendChild(el('li', {}, [el('a', { href: 'releases.html#' + r.c.id }, [el('img', { src: r.c.img || 'img/rel/' + r.c.id + '.jpg', alt: '', loading: 'lazy' }), el('b', { text: r.title }), el('span', { text: r.year })])]));
+  });
+  var dates = document.getElementById('with-dates');
+  EVENTS.forEach(function (e) {
+    if (e[2].indexOf(who) >= 0) dates.appendChild(el('li', {}, [el('time', { text: e[1] + ' ' + e[0] }), linked(e[2], e[3])]));
+  });
 }
 
 /* Next upcoming date on the home page */
@@ -165,7 +209,6 @@ if (latest) {
 var full = document.getElementById('full-archive');
 if (full) {
   var FILTERS = [['', 'All'], ['film', 'Film'], ['sound', 'Sound'], ['live', 'Live'], ['release', 'Releases'], ['exhibition', 'Exhibitions'], ['curating', 'Curating'], ['teaching', 'Workshops & residencies']];
-  var RELEASE_YEARS = { 'Extra Skeleton': '2017', '9th result of the double-deaf experiment with bubbles': '2013' };
   var kinds = function (t) {
     var k = [];
     if (/T\.A\.T\.V|emitter (micro|night)/.test(t) && !/release/.test(t)) k.push('curating');
@@ -181,6 +224,7 @@ if (full) {
   EVENTS.forEach(function (e) { entries.push({ year: e[0], when: e[1], text: e[2], kinds: kinds(e[2]), node: function () { return linked(e[2], e[3]); }, soon: isUpcoming(e) }); });
   function release(title, credits, url, year) {
     entries.push({ year: year, when: 'release', text: title + ' ' + credits, kinds: ['release'], node: function () {
+      var c = COVERS[title]; if (c) url = 'releases.html#' + c.id;
       var a = url ? el('a', { href: url, text: title }) : el('span', { text: title });
       if (/^https?:/.test(url || '')) { a.target = '_blank'; a.rel = 'noopener'; }
       return el('span', {}, [a, el('small', { text: credits ? ' ' + credits : '' })]);
@@ -191,7 +235,7 @@ if (full) {
       var own = /^\d{4}$/.test(p[0]);
       release(own ? d[0] + ' ' + p[0] : p[0], p[1], p[2], own ? p[0] : p[1].match(/\d{4}/g).pop());
     });
-    release(d[0], d[1], d[2], RELEASE_YEARS[d[0]] || (d[1].match(/\b20\d\d\b/g) || ['']).pop());
+    release(d[0], d[1], d[2], (COVERS[d[0]] || {}).year || (d[1].match(/\b20\d\d\b/g) || ['']).pop());
   });
   var plain = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
   var box = document.getElementById('find'), bar = document.getElementById('filters'), current = '';
@@ -234,7 +278,7 @@ if (front) {
   var f = FRONT[((month % FRONT.length) + FRONT.length) % FRONT.length];
   front.appendChild(el('img', { src: f[0], width: '1800', height: '1213', alt: f[1] }));
   /* the caption line is always there, so the page keeps the same height */
-  front.appendChild(el('figcaption', {}, [f[2] ? el('a', { href: f[3], text: f[2] }) : document.createTextNode('\u00a0')]));
+  front.appendChild(el('figcaption', {}, [f[2] ? el('a', { href: f[3], text: f[2] }) : document.createTextNode('\u00a0'), document.createTextNode(f[4] ? ' · ' + f[4] : '')]));
 }
 
 /* Listen: always the newest Last Minute Of. With a video or sound file it plays on the site:

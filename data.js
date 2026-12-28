@@ -24,6 +24,7 @@ var WORKS = [
   ['Sound for film', 'sound design and mix', 'sound-for-film.html', 'sound film'],
   ['T.A.T.V.', 'expanded television festival', 'tatv.html', 'curating'],
   ['emitter micro', 'label and festival', 'emitter-micro.html', 'curating'],
+  ['With Hopek Quirin', 'duo and collaborations', 'hopek-quirin.html', 'sound live'],
   ['With John Bock', 'music and performance, since 2007', 'john-bock.html', 'sound film'],
   ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
   ['Workshops', 'workshops', 'workshops.html', 'teaching']
@@ -182,16 +183,6 @@ var EVENTS = [
   ['2011','May','Open studio and noise jams at emitter19 with Pierce Warnecke', { 'noise jams': 'https://soundcloud.com/emitter19/pierce-warnecke-christoph' }]
 ];
 
-var RELEASES = [
-  ['Temporal Fields & Delocalised Recordings [AABA#15]', '2467973636'],
-  ['Hell’s Bells (Original Motion Picture Soundtrack)', '2325848294'],
-  ['Spectral Evidence', '2925371010'],
-  ['Dead & Juicy (Original Motion Picture Soundtrack)', '649454284'],
-  ['AKP [AABA#10]', '3755395536'],
-  ['The Last Day on Earth', '2250621328'],
-  ['2(3) Incomplete Tryptichs', '949459839'],
-  ['Hopek Quirin, Anton Mobin, Kris Limbach', '3623393236']
-];
 
 var DISCO = [
   /* Newest year on top: it is also the "Listen" on the front page. To play it on the site itself, add a video or sound file at the end:
@@ -250,11 +241,45 @@ var DISCO = [
   ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
 ];
 
-/* Front page: one of these pictures per month. File, description, work, page */
+/* Front page: one of these pictures per month. File, description, work, page, photographer */
 var FRONT = [
   ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],
   ['img/ohnmacht-still-3.jpg', 'Stacked car wrecks at night in blue light', 'Ohnmacht', 'ohnmacht.html'],
+  ['img/front-tatv.jpg', 'Double exposure: Kris Limbach at the controls, a brick wall, a hand on a laptop with the label Frank Bretschneider', 'T.A.T.V.', 'tatv.html'],
+  ['img/front-vertical-movements.jpg', 'Hands on cables and small devices between candles, a laptop in front', 'Vertical Movements', 'vertical-movements.html', 'photo: Victoria Manjón-Cabeza'],
   ['img/lost-color-landscape.jpg', 'A woman in white standing in a burnt landscape, mountains in the haze', 'The Lost Color', 'the-lost-color.html'],
   ['img/ployz-shelter.jpg', 'Live performance in a dark church, a projected shape above', 'Feedback for the last Shelter, with Ployz', 'feedback-for-the-last-shelter.html'],
   ['img/airports-still.jpg', 'Film still in amber: blurred silhouette of a statue, film emulsion bubbling', 'Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html']
 ];
+
+/* Releases page: cover, address (releases.html#...), notes, more links and Bandcamp player for each release in DISCO above.
+   A release without an entry here shows in the text list at the end of the page */
+var COVERS = {
+  'Full Album': { id: 'full-album', player: 'album=2332156241', notes: ['Voice: Amelie Gottsmann (track 2). Mandoline: Hopek Quirin (tracks 8, 15).', 'Design and layout: Mariana Hoyos. Photography: Werner Sticher.'], links: [['About the album', 'full-album.html']] },
+  'begin _if_ (4)': { id: 'begin-if-4', img: 'img/begin-if-4.jpg', links: [['About the series', 'begin-if.html']] },
+  'begin _if_ (3)': { id: 'begin-if-3', img: 'img/begin-if-3-front.jpg', player: 'album=3896436018', notes: ['Limited cassette release. Photography and layout: Julien Charlon. Violin: Angelina Kartsaki.'], links: [['Review: Ed Pinsent, The Sound Projector', 'http://www.thesoundprojector.com/2015/03/29/do-while/'], ['About the series', 'begin-if.html']] },
+  'begin _if_ (2)': { id: 'begin-if-2', img: 'img/begin-if-2.jpg', player: 'album=2456331960', links: [['About the series', 'begin-if.html']] },
+  'begin _if_ (1)': { id: 'begin-if-1', img: 'img/begin-if-1.jpg', links: [['About the series', 'begin-if.html']] },
+  'A Computerized Star': { id: 'computerized-star', player: 'album=1637405535' },
+  'Spectral Evidence': { id: 'spectral-evidence', player: 'album=2925371010' },
+  'Audiosfera. Experimentación sonora 1980-2020': { id: 'audiosfera' },
+  'A*rray 4, Pt. 1': { id: 'array-4', player: 'album=2731759254/track=1698374266' },
+  'XQX: Next Quasi Complex': { id: 'xqx', player: 'album=293852925', links: [['Motto Books', 'http://www.mottodistribution.com/shop/xqx-next-quasi-complex-n-4h-john-bock-kris-limbach-verlag-der-buchhandlung-walther-konig.html']] },
+  'Caspar Dead Pain': { id: 'caspar-dead-pain', player: 'album=1238090633' },
+  'Hell’s Bells (OST)': { id: 'hells-bells', player: 'album=2325848294', notes: ['Original motion picture soundtrack. Co-production Verlag der Buchhandlung Walther König and emitter micro.'] },
+  'Dead & Juicy (OST)': { id: 'dead-juicy', player: 'album=649454284', notes: ['Original motion picture soundtrack. Co-production Verlag der Buchhandlung Walther König and emitter micro.'] },
+  'AKP [AABA#10]': { id: 'akp', player: 'album=3755395536', links: [['emitter micro', 'https://emittermicro.wordpress.com/em-009/']] },
+  'The Last Day on Earth': { id: 'last-day-on-earth', player: 'album=2250621328', links: [['Staaltape', 'https://staaltape.wordpress.com/the-last-day-on-earth-midori-hiranokris-limbach/']] },
+  'Extra Skeleton': { id: 'extra-skeleton', year: '2017' },
+  'Music for Dysfunctional Airports': { id: 'super-sensor', links: [['About the film', 'music-for-dysfunctional-airports.html']] },
+  'Live at Plateforme Paris 21.04.2014': { id: 'plateforme-paris', year: '2016' },
+  'PARAL-LEL': { id: 'paral-lel' },
+  '21': { id: '21', year: '2014' },
+  'Kein Zurück!': { id: 'kein-zurueck', player: 'album=112285236', links: [['Review: Vital Weekly 898, on modisti', 'http://modisti.com/13/2013/09/17/vital-weekly-898/']] },
+  'Hopek Quirin, Anton Mobin & Kris Limbach': { id: 'quirin-mobin-limbach', player: 'album=3623393236', links: [['Review: Vital Weekly 884', 'http://www.vitalweekly.net/884.html']] },
+  '9th result of the double-deaf experiment with bubbles': { id: '9-paral-lel', year: '2013' },
+  'Sonic Landscape Interventions': { id: 'sonic-landscape-box', notes: ['Each box and object is different.'], links: [['About the sound walk', 'sonic-landscape-interventions.html']] },
+  '3pr(iii)4ses': { id: '3priii4ses', notes: ['Kris Limbach: Zanshin Particles. Flavien Gillié: La pelouse devient jardin. Joe Stevens: Hospital waiting.'] },
+  'Four Corners of the Night': { id: 'four-corners', player: 'album=3695872224', links: [['Staaltape', 'http://staaltape.wordpress.com/four-corners-of-the-night/']] },
+  '2(3), incomplete triptychs': { id: 'incomplete-triptychs', player: 'album=949459839', links: [['Review: “The White Cube”, The Sound Projector', 'http://www.thesoundprojector.com/2013/09/09/the-white-cube/']] }
+};
