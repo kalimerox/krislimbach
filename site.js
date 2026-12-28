@@ -105,7 +105,7 @@ function releaseList() {
 }
 /* Under a cover: title, label, and the year small at the end */
 function caption(r) {
-  return [el('b', { text: r.title })].concat(r.c.label ? [el('span', { text: r.c.label })] : [], [el('small', { text: r.year })]);
+  return [el('b', { text: r.title })].concat(r.c.va ? [el('span', { text: 'various artists' })] : [], r.c.label ? [el('span', { text: r.c.label })] : [], [el('small', { text: r.year })]);
 }
 function link(url, text) {
   var a = el('a', { href: url, text: text });
@@ -233,7 +233,7 @@ if (full) {
       var a = url ? el('a', { href: url, text: title }) : el('span', { text: title });
       if (/^https?:/.test(url || '')) { a.target = '_blank'; a.rel = 'noopener'; }
       /* title, label, then the year, small. Without a cover entry the credits stand in for the label */
-      var label = (c && c.label) || (c ? '' : credits.replace(new RegExp('( ·|,) ' + year + '$'), ''));
+      var label = (c && c.label && (c.va ? 'various artists · ' : '') + c.label) || (c ? '' : credits.replace(new RegExp('( ·|,) ' + year + '$'), ''));
       return el('span', { class: 'rel-line' }, [a].concat(label ? [el('span', { text: label })] : [], title.slice(-4) === year ? [] : [el('small', { text: year })]));
     } });
   }

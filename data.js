@@ -207,12 +207,12 @@ var DISCO = [
     ['begin _if_ (2)', 'modisti netlabel / framework radio · 2010', 'https://krislimbach.bandcamp.com/album/begin-if-2', 'img/begin-if-2.jpg'],
     ['begin _if_ (1)', 'Contour Editions · 2009', 'https://www.contoureditions.com/releases/ce.onl_0002/ce.onl_0002.html', 'img/begin-if-1.jpg']
   ]],
-  ['Stay On The First Of May', 'on The Wire Tapper 69 · CD with The Wire 502 · 2025', 'https://www.thewire.co.uk/audio/the-wire-tapper/the-wire-tapper-69/15'],
-  ['El Luar', 'on Earsheltering: 20 Years of Noise, RV 666 · earsheltering · 2024', 'https://earsheltering.bandcamp.com/album/earsheltering-20-years-of-noise-rv-666'],
+  ['Stay On The First Of May', 'on The Wire Tapper 69 · various artists · CD with The Wire 502 · 2025', 'https://www.thewire.co.uk/audio/the-wire-tapper/the-wire-tapper-69/15'],
+  ['El Luar', 'on Earsheltering: 20 Years of Noise, RV 666 · various artists · earsheltering · 2024', 'https://earsheltering.bandcamp.com/album/earsheltering-20-years-of-noise-rv-666'],
   ['Full Album', 'solo album, developed at EMS Stockholm · dents de scie · digital, 17 tracks · 2024', 'https://dents-de-scie.bandcamp.com/album/full-album'],
-  ['A Computerized Star', 'on point cloud noise II · Silent Records · 2022', 'https://silentrecords.bandcamp.com/album/point-cloud-noise-ii'],
+  ['A Computerized Star', 'on point cloud noise II · various artists · Silent Records · 2022', 'https://silentrecords.bandcamp.com/album/point-cloud-noise-ii'],
   ['Spectral Evidence', 'Rieko Okuda & Kris Limbach · Zeromoon · cassette & digital · 2020', 'https://zeromoon.bandcamp.com/album/spectral-evidence'],
-  ['Audiosfera. Experimentación sonora 1980-2020', 'exhibition and release · Museo Reina Sofía, Madrid · curated by Francisco López · 2020', 'https://www.museoreinasofia.es/en/exhibition/audiosphere'],
+  ['Audiosfera. Experimentación sonora 1980-2020', 'exhibition and release · various artists · Museo Reina Sofía, Madrid · curated by Francisco López · 2020', 'https://www.museoreinasofia.es/en/exhibition/audiosphere'],
   ['A*rray 4, Pt. 1', 'Wendy Eisenberg, Jonathan Zorn, Kris Limbach & Gil Sansón · Andy Graydon · on A*rray, 2020', 'https://andygraydon.bandcamp.com/album/a-rray-4'],
   ['XQX: Next Quasi Complex', 'John Bock & Kris Limbach · vinyl · Verlag der Buchhandlung Walther König · 2020', 'https://krislimbach.bandcamp.com/album/xqx-n-4h'],
   ['Caspar Dead Pain', 'Guido Henneböhl, Hopek Quirin & Kris Limbach · H.A.K Lofi Records · HAK265 · 2019', 'https://haklofirecord.bandcamp.com/album/hak265-kaspar-dead-pain'],
@@ -221,15 +221,15 @@ var DISCO = [
   ['AKP [AABA#10]', 'Anton Mobin, Kris Limbach & Pierce Warnecke · Middle Eight / emitter micro · AABA#10 / EM009, 300 copies · 2017', 'https://middleeightrecordings.bandcamp.com/album/akp-aaba-10'],
   ['The Last Day on Earth', 'split, Midori Hirano & Kris Limbach · Staaltape · 2017', 'https://staaltape.bandcamp.com/album/the-last-day-on-earth-complete-album'],
   ['Extra Skeleton', 'Hopek Quirin & Kris Limbach · A.M.P-RECS · amp141', 'https://archive.org/details/amp141'],
-  ['Music for Dysfunctional Airports', 'various artists · Super Sensor, curated by Francisco López · 2017', 'https://www.diskpol.com/article_info.php?articles_id=3217'],
+  ['Music for Dysfunctional Airports', 'on Super Sensor · various artists · curated by Francisco López · 2017', 'https://www.diskpol.com/article_info.php?articles_id=3217'],
   ['Live at Plateforme Paris 21.04.2014', 'Anton Mobin, Kris Limbach & Hopek Quirin · A.M.P-RECS · amp140 · 2016', 'https://archive.org/details/amp140'],
   ['___, Idiot Switch & Kris Limbach', 'Brendan Dougherty, Guido Henneböhl, Keith O’Brien & Kris Limbach · video, Super 8, electronics · Experimental Music Yearbook · 2015', 'https://experimentalmusicyearbook.com/___'],
   ['PARAL-LEL', 'Hopek Quirin & Kris Limbach · Classwar Karaoke · 2015', 'https://web.archive.org/web/20150517044605/http://classwarkaraoke.bandcamp.com:80/album/paral-lel-nr1-15'],
   ['21', 'Hopek Quirin (microcassettes, bass) & Kris Limbach (tapes, prepared drums) · live at Taborkirche Berlin, 04.04.2014 · A.M.P-RECS · amp137 · 2014', 'https://archive.org/details/amp137'],
-  ['The Don Don', 'Guido Henneböhl, Hopek Quirin & Kris Limbach · on Classwar Karaoke 0027 Survey · 2014', 'https://archive.org/details/Classwar_Karaoke_-_0027_Survey-16882'],
+  ['The Don Don', 'Guido Henneböhl, Hopek Quirin & Kris Limbach · on Classwar Karaoke 0027 Survey · various artists · 2014', 'https://archive.org/details/Classwar_Karaoke_-_0027_Survey-16882'],
   ['Kein Zurück!', 'Kris Limbach, Miguel A. Garcia & Kerstin Podbiel · VHS multiple + art print, ed. 33 · Staalplaat · 2013', 'https://krislimbach.bandcamp.com/album/kein-zur-ck'],
   ['Hopek Quirin, Anton Mobin & Kris Limbach', 'CD · emitter micro · 2013 · review: Vital Weekly 884', 'https://emittermicro.bandcamp.com/album/hopek-quirin-anton-mobin-kris-limbach'],
-  ['9th result of the double-deaf experiment with bubbles', 'Kotomi Nishiwaki, Yuko Matsuyama, Kris Limbach & Hopek Quirin · 9-PARAL-LEL on Classwar Karaoke 0021 Survey', 'http://freemusicarchive.org/music/Classwar_Karaoke/Classwar_Karaoke_-_0021_Survey/'],
+  ['9th result of the double-deaf experiment with bubbles', 'Kotomi Nishiwaki, Yuko Matsuyama, Kris Limbach & Hopek Quirin · 9-PARAL-LEL on Classwar Karaoke 0021 Survey · various artists', 'http://freemusicarchive.org/music/Classwar_Karaoke/Classwar_Karaoke_-_0021_Survey/'],
   ['Sonic Landscape Interventions', 'sound box / art multiple, 20 numbered and signed boxes with CD, booklet and found object · Rumsti Pumsti · 2012', 'https://soniclandscapeinterventions.wordpress.com/the-project/'],
   ['Miniatures for Mobiles: Sonic Landscape Interventions', 'aporee · 2012', 'https://web.archive.org/web/20141230035920/http://aporee.org/mfm/tracker.php?id=47'],
   ['¡RE-record! A path through sonic landscapes', 're-recordings of tracks by Flavien Gillié, Hopek Quirin, Jochen Arbeit, Pierce Warnecke, Jen Eberhardt, Anton Mobin, Dario Moratilla, Hans Nibler Memorial · Radio Residue · 2012', 'http://www.mixcloud.com/krislimbach/re-record-a-path-through-sonic-landscapes/'],
@@ -239,8 +239,8 @@ var DISCO = [
   ['Exquisite Corpse Audio Chain Letter 251', 'with Hal McGee, Post-Avantist, Ars Sonor, Roberto Lazzarino, Marax, Thee Uncondemning Monk, Hobo Liked Gnomix, Anton Mobin · 2012', 'http://www.archive.org/download/ecaclv4/ExquisiteCorpseAudioChainLetter251.mp3'],
   ['Exquisite Corpse Audio Chain Letter 355', 'with Hal McGee, Ars Sonor, Don Cook, Ade Bordicott, Karl Hammond, Òscar Hidalgo, Otto von Rhinau, Soma · 2012', 'http://www.archive.org/download/ecaclv5/ExquisiteCorpseAudioChainLetter355.mp3'],
   ['2(3), incomplete triptychs', 'Kris Limbach & Pierce Warnecke · emitter micro 001 · 2011 · review: The Sound Projector', 'https://emittermicro.wordpress.com/em-001/'],
-  ['For Egypt', 'Anton Mobin & kx-second lost Puppy Revolte · International Email Audio Art Project Vol. 9 · 2011', 'https://archive.org/details/InternationalEmailAudioArtProjectVolume9'],
-  ['Contrasts', 'Anton Mobin & second lost puppy revolte · International Email Audio Art Project Vol. 5 · 2010', 'http://archive.org/details/InternationalEmailAudioArtProjectVolume5'],
+  ['For Egypt', 'Anton Mobin & kx-second lost Puppy Revolte · on International Email Audio Art Project Vol. 9 · various artists · 2011', 'https://archive.org/details/InternationalEmailAudioArtProjectVolume9'],
+  ['Contrasts', 'Anton Mobin & second lost puppy revolte · on International Email Audio Art Project Vol. 5 · various artists · 2010', 'http://archive.org/details/InternationalEmailAudioArtProjectVolume5'],
   ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
 ];
 
@@ -273,6 +273,7 @@ var FRONT = [
   ['img/airports-still.jpg', 'Film still in amber: blurred silhouette of a statue, film emulsion bubbling', 'Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html']
 ];
 
+/* va: true = a compilation, shows "various artists" under the cover and in the archive */
 /* Releases page: cover, address (releases.html#...), label, reviews (who, real quote or empty, link), notes, more links and Bandcamp player for each release in DISCO above.
    A release without an entry here shows in the text list at the end of the page */
 var COVERS = {
@@ -281,11 +282,11 @@ var COVERS = {
   'begin _if_ (3)': { id: 'begin-if-3', label: 'Agxivatein', img: 'img/begin-if-3-front.jpg', player: 'album=3896436018', notes: ['Limited cassette release. Photography and layout: Julien Charlon. Violin: Angelina Kartsaki.'], links: [['About the series', 'begin-if.html']], reviews: [['Ed Pinsent, “Do While”, The Sound Projector, 2015', '“It’s certainly a minimal item, a tape which you’re not even sure is working for about the first five minutes, and when it does finally yield up some sounds from its inscrutable surface, it’s far from clear what we might be listening to, if indeed we’re hearing anything at all. For a long time my personal benchmark in this ultra-quiet genre – which I used to call “Very Special Nothing Music” – was the work of Bernhard Günter […]. But Günter always seemed ever so slightly affected […]. I’m not getting any sense of that with this Limbach tape, which for all its mysterious pauses and inexplicable qualities, feels a lot more natural and honest to me. […] the work […] follows a structural map that is so conceptual and hidden that the listener will never understand it, or even discern it. […] Limbach’s take on the technique is sympathetic and subtle. […] the splendid Herr Limbach, whose sound-art here is, while challenging, also very beautiful, refined, and highly intriguing.”', 'http://www.thesoundprojector.com/2015/03/29/do-while/']] },
   'begin _if_ (2)': { id: 'begin-if-2', label: 'modisti netlabel / framework radio', img: 'img/begin-if-2.jpg', player: 'album=2456331960', links: [['About the series', 'begin-if.html']] },
   'begin _if_ (1)': { id: 'begin-if-1', label: 'Contour Editions', img: 'img/begin-if-1.jpg', links: [['About the series', 'begin-if.html']] },
-  'Stay On The First Of May': { id: 'wire-tapper-69', label: 'The Wire Tapper 69', notes: ['From Full Album. Cover: Martin Groch.'], links: [['Full Album', 'full-album.html']] },
-  'El Luar': { id: 'earsheltering-20', label: 'earsheltering', player: 'album=82040771', notes: ['From Full Album. Cover: Alkbazz.'], links: [['Full Album', 'full-album.html']] },
-  'A Computerized Star': { id: 'computerized-star', label: 'Silent Records', player: 'album=1637405535' },
+  'Stay On The First Of May': { id: 'wire-tapper-69', va: true, label: 'The Wire Tapper 69', notes: ['From Full Album. Cover: Martin Groch.'], links: [['Full Album', 'full-album.html']] },
+  'El Luar': { id: 'earsheltering-20', va: true, label: 'earsheltering', player: 'album=82040771', notes: ['From Full Album. Cover: Alkbazz.'], links: [['Full Album', 'full-album.html']] },
+  'A Computerized Star': { id: 'computerized-star', va: true, label: 'Silent Records', player: 'album=1637405535' },
   'Spectral Evidence': { id: 'spectral-evidence', label: 'Zeromoon', player: 'album=2925371010', reviews: [['Ed Pinsent, The Sound Projector, 2021', '', 'https://www.thesoundprojector.com/2021/01/26/zeromoon-zenoblasts/']] },
-  'Audiosfera. Experimentación sonora 1980-2020': { id: 'audiosfera', label: 'Museo Reina Sofía' },
+  'Audiosfera. Experimentación sonora 1980-2020': { id: 'audiosfera', va: true, label: 'Museo Reina Sofía' },
   'A*rray 4, Pt. 1': { id: 'array-4', label: 'Andy Graydon', player: 'album=2731759254/track=1698374266' },
   'XQX: Next Quasi Complex': { id: 'xqx', label: 'Verlag der Buchhandlung Walther König', player: 'album=293852925', links: [['Motto Books', 'http://www.mottodistribution.com/shop/xqx-next-quasi-complex-n-4h-john-bock-kris-limbach-verlag-der-buchhandlung-walther-konig.html']] },
   'Caspar Dead Pain': { id: 'caspar-dead-pain', label: 'H.A.K Lofi Records', player: 'album=1238090633', reviews: [['Frans de Waard, Vital Weekly 1200', '', 'https://www.vitalweekly.net/number-1200/']] },
@@ -294,22 +295,22 @@ var COVERS = {
   'AKP [AABA#10]': { id: 'akp', label: 'Middle Eight / emitter micro', player: 'album=3755395536', links: [['emitter micro', 'https://emittermicro.wordpress.com/em-009/']], reviews: [['Ed Pinsent, The Sound Projector, 2018', '', 'http://www.thesoundprojector.com/2018/08/27/the-rift-that-sets/'], ['Frans de Waard, Vital Weekly 1115', '', 'https://www.vitalweekly.net/number-1115/']] },
   'The Last Day on Earth': { id: 'last-day-on-earth', label: 'Staaltape', player: 'album=2250621328', links: [['Staaltape', 'https://staaltape.wordpress.com/the-last-day-on-earth-midori-hiranokris-limbach/']], reviews: [['Ed Pinsent, The Sound Projector, 2018', '', 'https://www.thesoundprojector.com/2018/03/27/perilous-times/']] },
   'Extra Skeleton': { id: 'extra-skeleton', label: 'A.M.P-RECS', year: '2017' },
-  'Music for Dysfunctional Airports': { id: 'super-sensor', label: 'Super Sensor', links: [['About the film', 'music-for-dysfunctional-airports.html']] },
+  'Music for Dysfunctional Airports': { id: 'super-sensor', va: true, label: 'Super Sensor', links: [['About the film', 'music-for-dysfunctional-airports.html']] },
   'Live at Plateforme Paris 21.04.2014': { id: 'plateforme-paris', label: 'A.M.P-RECS', year: '2016' },
   '___, Idiot Switch & Kris Limbach': { id: 'idiot-switch', label: 'Experimental Music Yearbook' },
   'PARAL-LEL': { id: 'paral-lel', label: 'Classwar Karaoke' },
-  'The Don Don': { id: 'the-don-don', label: 'Classwar Karaoke' },
+  'The Don Don': { id: 'the-don-don', va: true, label: 'Classwar Karaoke' },
   '21': { id: '21', label: 'A.M.P-RECS', year: '2014' },
   'Kein Zurück!': { id: 'kein-zurueck', label: 'Staalplaat', player: 'album=112285236', reviews: [['Frans de Waard, Vital Weekly 898', '', 'https://www.vitalweekly.net/number-898/']] },
   'Hopek Quirin, Anton Mobin & Kris Limbach': { id: 'quirin-mobin-limbach', label: 'emitter micro', player: 'album=3623393236', reviews: [['Frans de Waard, Vital Weekly 884', '', 'https://www.vitalweekly.net/number-884/']] },
-  '9th result of the double-deaf experiment with bubbles': { id: '9-paral-lel', label: 'Classwar Karaoke', year: '2013' },
+  '9th result of the double-deaf experiment with bubbles': { id: '9-paral-lel', va: true, label: 'Classwar Karaoke', year: '2013' },
   'Sonic Landscape Interventions': { id: 'sonic-landscape-box', label: 'Rumsti Pumsti', notes: ['Each box and object is different.'], links: [['About the sound walk', 'sonic-landscape-interventions.html']] },
   '¡RE-record! A path through sonic landscapes': { id: 're-record', label: 'Radio Residue', links: [['About the sound walk', 'sonic-landscape-interventions.html']] },
   '3pr(iii)4ses': { id: '3priii4ses', label: 'earsheltering', notes: ['Kris Limbach: Zanshin Particles. Flavien Gillié: La pelouse devient jardin. Joe Stevens: Hospital waiting.'] },
   'Four Corners of the Night': { id: 'four-corners', label: 'Staaltape', player: 'album=3695872224', links: [['Staaltape', 'http://staaltape.wordpress.com/four-corners-of-the-night/']], reviews: [['Ed Pinsent, The Sound Projector, 2012', '', 'http://www.thesoundprojector.com/2012/10/24/the-european-canon-is-here/'], ['Frans de Waard, Vital Weekly 832', '', 'https://www.vitalweekly.net/number-832/']] },
   '2(3), incomplete triptychs': { id: 'incomplete-triptychs', label: 'emitter micro', player: 'album=949459839', reviews: [['Ed Pinsent, The Sound Projector, 2013', '', 'http://www.thesoundprojector.com/2013/09/09/the-white-cube/']] },
-  'For Egypt': { id: 'for-egypt', label: 'International Email Audio Art Project' },
-  'Contrasts': { id: 'contrasts', label: 'International Email Audio Art Project' },
+  'For Egypt': { id: 'for-egypt', va: true, label: 'International Email Audio Art Project' },
+  'Contrasts': { id: 'contrasts', va: true, label: 'International Email Audio Art Project' },
   'A Fragment of a dream reminds me': { id: 'reward-lost-puppy', label: 'self-published' }
 };
 
