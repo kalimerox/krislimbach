@@ -6,6 +6,14 @@
    RELEASES: [title, Bandcamp album id, link]
    DISCO: [title, credits, link (optional), parts (optional): [[title, credits, link, cover image]]]
    ============================================================ */
+/* FEATURED: the big pictures on the front page: [title, line below, page, picture, alt text, part of the picture to show (optional)] */
+var FEATURED = [
+  ['Ohnmacht', 'Experimental feature film, 2027', 'ohnmacht.html', 'img/ohnmacht-still-2.jpg', 'Two women face each other between car wrecks in blue night light'],
+  ['Performance for film and tapes', 'Solo, live with Super 8 and tape', 'film-and-tapes.html', 'img/film-tapes-2026.jpg', 'Kris Limbach at his setup in purple light at Madame Claude, Berlin, 2026', '50% 42%'],
+  ['T.A.T.V.', 'Temporary Autonomous Tele Vision, expanded television festival', 'tatv.html', 'img/tatv-6-control.jpg', 'Control desk with cameras and mixing in the Galiläakirche, a performer on stage', '50% 55%'],
+  ['Feedback for the last Shelter', 'Live audiovisual performance with Ployz', 'feedback-for-the-last-shelter.html', 'img/ployz-shelter.jpg', 'Kris Limbach and Ployz on a dark stage under a large projection', '50% 100%']
+];
+
 /* WORKS: [title, kind, page, filters]   shown at the top of the archive */
 var WORKS = [
   ['Ohnmacht', 'experimental feature film', 'ohnmacht.html', 'film'],

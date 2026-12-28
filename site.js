@@ -210,6 +210,18 @@ if (latest) {
   });
 }
 
+/* Front page: featured works with pictures, the other works as one quiet line */
+var featured = document.getElementById('featured');
+if (featured) {
+  FEATURED.forEach(function (w) {
+    featured.appendChild(el('li', {}, [el('a', { href: w[2] }, [el('img', { src: w[3], alt: w[4], loading: 'lazy', style: 'object-position: ' + (w[5] || '50% 50%') }), el('b', { text: w[0] }), el('span', { text: w[1] })])]));
+  });
+  var more = document.getElementById('more-works');
+  WORKS.filter(function (w) { return !FEATURED.some(function (f) { return f[2] === w[2]; }); }).forEach(function (w) {
+    more.appendChild(el('a', { href: w[2], text: w[0] }));
+  });
+}
+
 /* Archive page: works, releases and dates in one list, with filters and search */
 var full = document.getElementById('full-archive');
 if (full) {

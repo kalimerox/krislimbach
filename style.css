@@ -527,3 +527,16 @@ body { font-size: 16px; }
 .front-img .now a:hover { color: var(--accent); }
 .rel-review + .rel-review { margin-top: 12px; }
 .photo-note { margin: 8px 0 0; font-size: 13px; color: var(--ink-mute); }
+
+/* Front page: featured works */
+.works { padding-block: 24px 96px; }
+.featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 32px; margin: 0; padding: 0; list-style: none; }
+.featured a { display: block; color: var(--ink); text-decoration: none; }
+.featured img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--panel); }
+.featured b { display: block; margin-top: 14px; font-size: 22px; font-weight: 400; line-height: 1.3; }
+.featured span { display: block; margin-top: 2px; font-size: 14px; color: var(--ink-soft); }
+.featured a:hover b { color: var(--accent); }
+.more-works { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 72px 0 0; padding-top: 20px; border-top: 1px solid rgba(246,237,240,.25); font-size: 14px; }
+.more-works a { color: var(--ink-soft); text-decoration: none; }
+.more-works a:hover { color: var(--accent); }
+@media (max-width: 700px) { .works { padding-block: 0 64px; } .featured { grid-template-columns: minmax(0, 1fr); gap: 36px; } .featured b { font-size: 19px; } .more-works { margin-top: 48px; } }
