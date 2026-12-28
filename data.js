@@ -231,9 +231,9 @@ var DISCO = [
   ['Sonic Landscape Interventions', 'sound box / art multiple, 20 numbered and signed boxes with CD, booklet and found object · Rumsti Pumsti · 2012', 'https://soniclandscapeinterventions.wordpress.com/the-project/'],
   ['Miniatures for Mobiles: Sonic Landscape Interventions', 'aporee · 2012', 'https://web.archive.org/web/20141230035920/http://aporee.org/mfm/tracker.php?id=47'],
   ['¡RE-record! A path through sonic landscapes', 're-recordings of tracks by Flavien Gillié, Hopek Quirin, Jochen Arbeit, Pierce Warnecke, Jen Eberhardt, Anton Mobin, Dario Moratilla, Hans Nibler Memorial · Radio Residue · 2012', 'http://www.mixcloud.com/krislimbach/re-record-a-path-through-sonic-landscapes/'],
-  ['framework:afield', 'framework radio, 16.12.2012 · produced by Christoph Limbach', 'https://frameworkradio.net/2012/12/401-2012-12-16/'],
+  ['framework:afield', 'framework radio, 16.12.2012 · produced by Kris Limbach', 'https://frameworkradio.net/2012/12/401-2012-12-16/'],
   ['3pr(iii)4ses', 'Kris Limbach (Zanshin Particles), Flavien Gillié & Joe Stevens · earsheltering 059 · free download · 2012', 'http://earsheltering.free.fr/earsheltering059.htm'],
-  ['Four Corners of the Night', 'Anton Mobin, Rinus van Alebeek, Christoph Limbach & Pierce Warnecke · cassette · Staaltape · 2012', 'https://staaltape.bandcamp.com/album/four-corners-of-the-night-complete-digital-release'],
+  ['Four Corners of the Night', 'Anton Mobin, Rinus van Alebeek, Kris Limbach & Pierce Warnecke · cassette · Staaltape · 2012', 'https://staaltape.bandcamp.com/album/four-corners-of-the-night-complete-digital-release'],
   ['Exquisite Corpse Audio Chain Letter 251', 'with Hal McGee, Post-Avantist, Ars Sonor, Roberto Lazzarino, Marax, Thee Uncondemning Monk, Hobo Liked Gnomix, Anton Mobin · 2012', 'http://www.archive.org/download/ecaclv4/ExquisiteCorpseAudioChainLetter251.mp3'],
   ['Exquisite Corpse Audio Chain Letter 355', 'with Hal McGee, Ars Sonor, Don Cook, Ade Bordicott, Karl Hammond, Òscar Hidalgo, Otto von Rhinau, Soma · 2012', 'http://www.archive.org/download/ecaclv5/ExquisiteCorpseAudioChainLetter355.mp3'],
   ['2(3), incomplete triptychs', 'Kris Limbach & Pierce Warnecke · emitter micro 001 · 2011 · review: The Sound Projector', 'https://emittermicro.wordpress.com/em-001/'],
@@ -252,7 +252,7 @@ var MASTERED = [
   ['Spies in Space', 'Band of Spies · Earwash Records', '2019', 'https://earwash.bandcamp.com/album/spies-in-space'],
   ['Sauvages Innocents', 'Hopek Quirin & Anton Mobin · Middle Eight Recordings', '2017', 'https://middleeightrecordings.bandcamp.com/album/sauvages-innocents-aaba-09'],
   ['Passing Tubes / Röhren', 'Hopek Quirin · emitter micro', '2017', 'https://emittermicro.bandcamp.com/album/hopek-quirin-passing-tubes-roehren'],
-  ['6 or 7', 'Hopek Quirin · H.A.K. Lo-Fi Record · mastering with Hopek Quirin', '2015', 'https://haklofirecord.bandcamp.com/album/hak259-6-or-7-hopek-quirin'],
+  ['6 or 7', 'Hopek Quirin · H.A.K. Lo-Fi Record · mastering together with him', '2015', 'https://haklofirecord.bandcamp.com/album/hak259-6-or-7-hopek-quirin'],
   ['Tod auf Kredit (1983)', 'Tod auf Kredit · suRRism-Phonoethics', '2015', 'https://surrism-phonoethics.bandcamp.com/album/tod-auf-kredit-1983'],
   ['Short Summer', 'Seiji Morimoto · emitter micro · recording and mastering', '2013', 'https://emittermicro.bandcamp.com/album/short-summer-seiji-morimoto']
 ];
