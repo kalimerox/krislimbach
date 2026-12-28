@@ -242,6 +242,17 @@ var DISCO = [
   ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
 ];
 
+/* Mastering for other artists, newest first. Shows only at the end of the archive, never under releases. Title, artists and label, year, link */
+var MASTERED = [
+  ['Story Destroyer', 'Ian Douglas-Moore & Pär Thörn · Firework Edition Records', '2020', 'https://iandouglas-mooreprthrn.bandcamp.com/album/story-destroyer'],
+  ['Temporal Fields & Delocalised Recordings', 'Hopek Quirin, Anton Mobin, Ayato and others · Middle Eight Recordings', '2019', 'https://middleeightrecordings.bandcamp.com/album/temporal-fields-delocalised-recordings-aaba-15'],
+  ['Spies in Space', 'Band of Spies · Earwash Records', '2019', 'https://earwash.bandcamp.com/album/spies-in-space'],
+  ['Sauvages Innocents', 'Hopek Quirin & Anton Mobin · Middle Eight Recordings', '2017', 'https://middleeightrecordings.bandcamp.com/album/sauvages-innocents-aaba-09'],
+  ['Passing Tubes / Röhren', 'Hopek Quirin · emitter micro', '2017', 'https://emittermicro.bandcamp.com/album/hopek-quirin-passing-tubes-roehren'],
+  ['Tod auf Kredit (1983)', 'Tod auf Kredit · suRRism-Phonoethics', '2015', 'https://surrism-phonoethics.bandcamp.com/album/tod-auf-kredit-1983'],
+  ['Short Summer', 'Seiji Morimoto · emitter micro · recording and mastering', '2013', 'https://emittermicro.bandcamp.com/album/short-summer-seiji-morimoto']
+];
+
 /* Front page: one of these pictures per month. File, description, work, page, photographer */
 var FRONT = [
   ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],

@@ -213,7 +213,7 @@ if (latest) {
 /* Archive page: works, releases and dates in one list, with filters and search */
 var full = document.getElementById('full-archive');
 if (full) {
-  var FILTERS = [['', 'All'], ['film', 'Film'], ['sound', 'Sound'], ['live', 'Live'], ['release', 'Releases'], ['exhibition', 'Exhibitions'], ['curating', 'Curating'], ['teaching', 'Workshops & residencies']];
+  var FILTERS = [['', 'All'], ['film', 'Film'], ['sound', 'Sound'], ['live', 'Live'], ['release', 'Releases'], ['exhibition', 'Exhibitions'], ['curating', 'Curating'], ['teaching', 'Workshops & residencies'], ['mastering', 'Mastering']];
   var kinds = function (t) {
     var k = [];
     if (/T\.A\.T\.V|emitter (micro|night)/.test(t) && !/release/.test(t)) k.push('curating');
@@ -268,6 +268,10 @@ if (full) {
         return el('li', {}, [el('time', { text: e.when }), n]);
       }));
     });
+    var mastered = MASTERED.filter(function (m) { return hit(m[2] + ' mastering ' + m[0] + ' ' + m[1], ['mastering']); });
+    if (mastered.length) full.appendChild(el('div', { class: 'year' }, [el('h2', { text: 'Mastering' }), el('ul', {}, mastered.map(function (m) {
+      return el('li', {}, [el('time', { text: m[2] }), el('span', { class: 'rel-line' }, [el('a', { href: m[3], target: '_blank', rel: 'noopener', text: m[0] }), el('span', { text: m[1] })])]);
+    }))]));
     if (!full.firstChild) full.appendChild(el('p', { class: 'none', text: 'Nothing found. Try fewer words or another filter.' }));
     bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-f') === current); });
   }
