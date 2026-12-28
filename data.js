@@ -244,12 +244,15 @@ var DISCO = [
 
 /* Mastering for other artists, newest first. Shows only at the end of the archive, never under releases. Title, artists and label, year, link */
 var MASTERED = [
+  ['kamaitachi', 'Seiji Morimoto & Andreas Voccia · emitter micro', '2025', 'https://emittermicro.bandcamp.com/album/kamaitachi'],
+  ['electronygen', 'Seiji Morimoto · emitter micro', '2024', 'https://emittermicro.bandcamp.com/album/seiji-morimoto-electronygen'],
   ['There’s been trouble in paradise', 'Litsa Kiousi · vinyl · mix and mastering with Hopek Quirin', '2022', 'https://www.litsakiousi.com/theres-been-trouble-in-paradise-the-vinyl-2022-2/'],
   ['Story Destroyer', 'Ian Douglas-Moore & Pär Thörn · Firework Edition Records', '2020', 'https://iandouglas-mooreprthrn.bandcamp.com/album/story-destroyer'],
   ['Temporal Fields & Delocalised Recordings', 'Hopek Quirin, Anton Mobin, Ayato and others · Middle Eight Recordings', '2019', 'https://middleeightrecordings.bandcamp.com/album/temporal-fields-delocalised-recordings-aaba-15'],
   ['Spies in Space', 'Band of Spies · Earwash Records', '2019', 'https://earwash.bandcamp.com/album/spies-in-space'],
   ['Sauvages Innocents', 'Hopek Quirin & Anton Mobin · Middle Eight Recordings', '2017', 'https://middleeightrecordings.bandcamp.com/album/sauvages-innocents-aaba-09'],
   ['Passing Tubes / Röhren', 'Hopek Quirin · emitter micro', '2017', 'https://emittermicro.bandcamp.com/album/hopek-quirin-passing-tubes-roehren'],
+  ['6 or 7', 'Hopek Quirin · H.A.K. Lo-Fi Record · mastering with Hopek Quirin', '2015', 'https://haklofirecord.bandcamp.com/album/hak259-6-or-7-hopek-quirin'],
   ['Tod auf Kredit (1983)', 'Tod auf Kredit · suRRism-Phonoethics', '2015', 'https://surrism-phonoethics.bandcamp.com/album/tod-auf-kredit-1983'],
   ['Short Summer', 'Seiji Morimoto · emitter micro · recording and mastering', '2013', 'https://emittermicro.bandcamp.com/album/short-summer-seiji-morimoto']
 ];
