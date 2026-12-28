@@ -136,7 +136,7 @@ if (grid) {
     var text = el('div', { class: 'rel-text' }, [el('h3', { text: r.title }), el('p', { class: 'meta', text: r.credits.replace(/ · review:.*$/, '').replace(new RegExp('( ·|,) ' + r.year + '$'), '') }), el('small', { text: r.year })]);
     (r.c.notes || []).forEach(function (n) { text.appendChild(el('p', { text: n })); });
     var links = el('div', { class: 'rel-links' });
-    if (r.url) links.appendChild(link(r.url, /bandcamp|archive\.org|mixcloud|freemusic|earshelt/.test(r.url) ? 'Listen' : 'Label page'));
+    if (r.url) links.appendChild(link(r.url, /bandcamp|archive\.org|mixcloud|freemusic|earshelt/.test(r.url) ? 'Listen' : /yearbook/.test(r.url) ? 'Watch' : 'Label page'));
     (r.c.links || []).forEach(function (l) { links.appendChild(link(l[1], l[0])); });
     text.appendChild(links);
     if (r.c.player) {
