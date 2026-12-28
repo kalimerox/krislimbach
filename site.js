@@ -210,7 +210,7 @@ if (latest) {
   });
 }
 
-/* Front page: featured works with pictures, the other works as one quiet line */
+/* Works page: featured works with pictures, the other works as one quiet line */
 var featured = document.getElementById('featured');
 if (featured) {
   FEATURED.forEach(function (w) {
