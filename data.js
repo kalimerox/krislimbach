@@ -11,9 +11,9 @@ var WORKS = [
   ['Ohnmacht', 'experimental feature film', 'ohnmacht.html', 'film'],
   ['The Lost Color', 'feature film', 'the-lost-color.html', 'film'],
   ['Music for Dysfunctional Airports', 'film', 'music-for-dysfunctional-airports.html', 'film'],
-  ['Feedback for the last Shelter', 'audiovisual performance with Ployz', 'feedback-for-the-last-shelter.html', 'live'],
+  ['Feedback for the last Shelter', 'collaboration with Ployz, audiovisual performance', 'feedback-for-the-last-shelter.html', 'live'],
   ['Performance for film and tapes', 'live, Super 8 and tape', 'film-and-tapes.html', 'live film'],
-  ['Secret Shots', 'live', 'secret-shots.html', 'live'],
+  ['Secret Shots', 'duo project with Scott Sinclair, audiovisual performance', 'secret-shots.html', 'live'],
   ['Panoptik', 'audiovisual performance', 'panoptik.html', 'live'],
   ['Vertical Movements', 'multichannel composition and performance', 'vertical-movements.html', 'sound live'],
   ['begin _if_ ()', 'series of compositions', 'begin-if.html', 'sound'],
@@ -255,6 +255,6 @@ var FRONT = [
   ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],
   ['img/ohnmacht-still-3.jpg', 'Stacked car wrecks at night in blue light', 'Ohnmacht', 'ohnmacht.html'],
   ['img/lost-color-landscape.jpg', 'A woman in white standing in a burnt landscape, mountains in the haze', 'The Lost Color', 'the-lost-color.html'],
-  ['img/ployz-shelter.jpg', 'Live performance in a dark church, a projected shape above', 'Feedback for the last Shelter', 'feedback-for-the-last-shelter.html'],
+  ['img/ployz-shelter.jpg', 'Live performance in a dark church, a projected shape above', 'Feedback for the last Shelter, with Ployz', 'feedback-for-the-last-shelter.html'],
   ['img/airports-still.jpg', 'Film still in amber: blurred silhouette of a statue, film emulsion bubbling', 'Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html']
 ];
