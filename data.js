@@ -257,7 +257,7 @@ var MASTERED = [
   ['6 or 7', 'Hopek Quirin · H.A.K. Lo-Fi Record · mastering together with him', '2015', 'https://haklofirecord.bandcamp.com/album/hak259-6-or-7-hopek-quirin'],
   ['Tod auf Kredit (1983)', 'Tod auf Kredit · suRRism-Phonoethics', '2015', 'https://surrism-phonoethics.bandcamp.com/album/tod-auf-kredit-1983'],
   ['Short Summer', 'Seiji Morimoto · emitter micro · recording and mastering', '2013', 'https://emittermicro.bandcamp.com/album/short-summer-seiji-morimoto'],
-  ['Dead Louise', 'mix and mastering', 'ca. 2008', '']
+  ['Dead Louise', 'mix and mastering', '2008', '']
 ];
 
 /* Front page: one of these pictures per month. File, description, work, page, photographer */
