@@ -520,6 +520,7 @@ body { font-size: 16px; }
 .rel-lines li { padding-block: 12px; border-bottom: 1px solid rgba(246,237,240,.14); }
 .rel-line a { color: var(--ink); text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
 .rel-line a:hover { color: var(--accent); }
+.rel-line b { font-weight: 400; color: var(--ink); }
 .front-img.playing figcaption { display: none; }
 .front-img .now { margin: 10px 0 0; font-size: 13px; color: var(--ink-mute); }
 .front-img .now a { color: var(--ink-soft); text-decoration-color: var(--ink-faint); }
