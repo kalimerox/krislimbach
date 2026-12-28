@@ -310,9 +310,11 @@ if (listen) {
   var onBandcamp = function (text) { return el('a', { href: m[2], target: '_blank', rel: 'noopener', text: text }); };
   if (m[4]) {
     var film = null, wide = document.getElementById('front-img');
-    var play = el('button', { type: 'button', text: 'Listen: ' + title });
-    var label = function () { play.textContent = (film && !film.paused ? 'Pause: ' : 'Listen: ') + title; };
-    var close = function () { film.remove(); film = null; if (wide) wide.classList.remove('playing'); label(); };
+    var play = el('button', { type: 'button', text: '' });
+    var label = function () { play.textContent = film && !film.paused ? 'Pause' : wide ? 'Listen to the last sound of ' + m[0] : 'Listen: ' + title; };
+    label();
+    var info = null;
+    var close = function () { film.remove(); film = null; if (info) { info.remove(); info = null; } if (wide) wide.classList.remove('playing'); label(); };
     play.addEventListener('click', function () {
       if (film) { if (film.paused) film.play(); else film.pause(); return; }
       film = el('video', { src: m[4], poster: m[3], playsinline: '', 'aria-label': title });
@@ -320,13 +322,16 @@ if (listen) {
       film.addEventListener('pause', label);
       film.addEventListener('ended', close);
       film.addEventListener('click', function () { if (film.paused) film.play(); else film.pause(); });
-      if (wide) { wide.classList.add('playing'); wide.insertBefore(film, wide.firstChild); } else listen.parentNode.insertBefore(film, listen.nextSibling);
+      if (wide) { wide.classList.add('playing'); wide.insertBefore(film, wide.firstChild);
+        /* below the picture while it plays: title, text of that year (second item in data.js) and the links */
+        info = el('p', { class: 'now' }, [el('a', { href: 'the-last-minute-of.html', text: title }), document.createTextNode(' · ' + (m[1] || 'one minute of sound from the past year') + ' · '), onBandcamp('Bandcamp')]);
+        wide.appendChild(info); } else listen.parentNode.insertBefore(film, listen.nextSibling);
       var started = film.play();
       if (started) started.catch(function () {});
       if (film.getBoundingClientRect().top < 0) film.scrollIntoView({ block: 'center' });
     });
     listen.appendChild(play);
-    listen.appendChild(onBandcamp('Bandcamp'));
+    if (!wide) listen.appendChild(onBandcamp('Bandcamp'));
   } else {
     listen.appendChild(onBandcamp('Listen: ' + title));
   }
