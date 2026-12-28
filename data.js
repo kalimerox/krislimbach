@@ -194,6 +194,8 @@ var RELEASES = [
 ];
 
 var DISCO = [
+  /* Newest year on top: it is also the "Listen" on the front page. To play it on the site itself, add a sound file at the end:
+     ['2026', '', 'https://...', 'img/lmo-2026.jpg', 'audio/the-last-minute-of-2026.mp3'], */
   ['The Last Minute Of', 'annual series · one minute of sound from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
     ['2025', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2025', 'img/lmo-2025.jpg'],
     ['2024', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2024', 'img/lmo-2024.jpg'],
@@ -246,4 +248,13 @@ var DISCO = [
   ['For Egypt', 'Anton Mobin & kx-second lost Puppy Revolte · International Email Audio Art Project Vol. 9 · 2011', 'https://archive.org/details/InternationalEmailAudioArtProjectVolume9'],
   ['Contrasts', 'Anton Mobin & second lost puppy revolte · International Email Audio Art Project Vol. 5 · 2010', 'http://archive.org/details/InternationalEmailAudioArtProjectVolume5'],
   ['A Fragment of a dream reminds me', 'Reward Lost Puppy (Kris Limbach & E.-J. Scott) · self-published, 100 copies · 2006']
+];
+
+/* Front page: one of these pictures per visit. File, description, work, page */
+var FRONT = [
+  ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],
+  ['img/ohnmacht-still-3.jpg', 'Stacked car wrecks at night in blue light', 'Ohnmacht', 'ohnmacht.html'],
+  ['img/lost-color-landscape.jpg', 'A woman in white standing in a burnt landscape, mountains in the haze', 'The Lost Color', 'the-lost-color.html'],
+  ['img/ployz-shelter.jpg', 'Live performance in a dark church, a projected shape above', 'Feedback for the last Shelter', 'feedback-for-the-last-shelter.html'],
+  ['img/airports-still.jpg', 'Film still in amber: blurred silhouette of a statue, film emulsion bubbling', 'Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html']
 ];

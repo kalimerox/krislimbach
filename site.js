@@ -226,3 +226,31 @@ if (full) {
   box.addEventListener('input', draw);
   fromHash();
 }
+
+/* Front page picture: a different one on each visit, it never changes while you look */
+var front = document.getElementById('front-img');
+if (front) {
+  var f = FRONT[Math.floor(Math.random() * FRONT.length)];
+  front.appendChild(el('img', { src: f[0], width: '1800', height: '1213', alt: f[1] }));
+  if (f[2]) front.appendChild(el('figcaption', {}, [el('a', { href: f[3], text: f[2] })]));
+}
+
+/* Listen: always the newest Last Minute Of. Plays here if there is a sound file, otherwise opens Bandcamp */
+var listen = document.getElementById('listen');
+if (listen) {
+  var minutes = DISCO.filter(function (d) { return d[0] === 'The Last Minute Of'; })[0][3];
+  var m = minutes[0], title = 'The Last Minute Of ' + m[0];
+  if (m[4]) {
+    var sound = new Audio(); sound.preload = 'none'; sound.src = m[4];
+    var play = el('button', { type: 'button', text: 'Listen: ' + title });
+    play.addEventListener('click', function () { if (sound.paused) sound.play(); else sound.pause(); });
+    ['play', 'pause', 'ended'].forEach(function (ev) { sound.addEventListener(ev, function () { play.textContent = (sound.paused ? 'Listen: ' : 'Pause: ') + title; }); });
+    listen.appendChild(play);
+  } else {
+    listen.appendChild(el('a', { href: m[2], target: '_blank', rel: 'noopener', text: 'Listen: ' + title }));
+  }
+  var all = document.getElementById('minutes');
+  if (all) minutes.forEach(function (p) {
+    all.appendChild(el('li', {}, [el('a', { href: p[2], target: '_blank', rel: 'noopener' }, [el('img', { src: p[3], alt: 'Cover of The Last Minute Of ' + p[0], loading: 'lazy' }), el('b', { text: p[0] })])]));
+  });
+}
