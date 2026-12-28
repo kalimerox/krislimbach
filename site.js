@@ -148,7 +148,7 @@ if (grid) {
       });
       text.appendChild(box);
     }
-    (r.c.reviews || []).forEach(function (v) { text.appendChild(el('div', { class: 'rel-review' }, [el('p', { text: v[1] }), link(v[2], v[0])])); });
+    (r.c.reviews || []).forEach(function (v) { text.appendChild(el('div', { class: 'rel-review' }, v[1] ? [el('p', { text: v[1] }), link(v[2], v[0])] : [link(v[2], 'Review: ' + v[0])])); });
     var x = el('button', { type: 'button', class: 'rel-close', 'aria-label': 'Close', text: '×' });
     x.addEventListener('click', function () { var t = openTile; closePanel(); hash(''); t.focus(); });
     panel = el('li', { class: 'rel-panel' }, [el('img', { src: name, alt: '' }), text, x]);
