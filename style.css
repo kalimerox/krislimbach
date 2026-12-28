@@ -494,3 +494,9 @@ body { font-size: 16px; }
 
 /* links inside the small text of a list stay as quiet as the text */
 .editions li span a { font: inherit; color: inherit; }
+
+/* Releases: title, label, then the year, small */
+.covers span { display: block; margin-top: 2px; line-height: 1.35; overflow-wrap: anywhere; }
+.covers small { display: block; margin-top: 3px; font-size: 11px; color: var(--ink-mute); }
+.rel-text .meta { margin-bottom: 4px; }
+.rel-text .meta + small { margin: 0 0 16px; font-size: 12px; }

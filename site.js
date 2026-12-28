@@ -103,6 +103,10 @@ function releaseList() {
   });
   return list.map(function (r, i) { return [r, i]; }).sort(function (a, b) { return b[0].year - a[0].year || a[1] - b[1]; }).map(function (r) { return r[0]; });
 }
+/* Under a cover: title, label, and the year small at the end */
+function caption(r) {
+  return [el('b', { text: r.title })].concat(r.c.label ? [el('span', { text: r.c.label })] : [], [el('small', { text: r.year })]);
+}
 function link(url, text) {
   var a = el('a', { href: url, text: text });
   if (/^https?:/.test(url)) { a.target = '_blank'; a.rel = 'noopener'; }
@@ -129,7 +133,7 @@ if (grid) {
     var again = tile === openTile; closePanel();
     if (again) { hash(''); return; }
     var name = (r.c.img || 'img/rel/' + r.c.id + '.jpg');
-    var text = el('div', { class: 'rel-text' }, [el('h3', { text: r.title }), el('p', { class: 'meta', text: r.credits })]);
+    var text = el('div', { class: 'rel-text' }, [el('h3', { text: r.title }), el('p', { class: 'meta', text: r.credits.replace(/ · review:.*$/, '').replace(new RegExp('( ·|,) ' + r.year + '$'), '') }), el('small', { text: r.year })]);
     (r.c.notes || []).forEach(function (n) { text.appendChild(el('p', { text: n })); });
     var links = el('div', { class: 'rel-links' });
     if (r.url) links.appendChild(link(r.url, /bandcamp|archive\.org|mixcloud|freemusic|earshelt/.test(r.url) ? 'Listen' : 'Label page'));
@@ -154,7 +158,7 @@ if (grid) {
   var rest = document.getElementById('rest'), tiles = {};
   releaseList().forEach(function (r) {
     if (!r.c) return rest.appendChild(el('li', {}, [el('b', {}, [r.url ? link(r.url, r.title) : document.createTextNode(r.title)]), el('span', { text: r.credits })]));
-    var inner = [el('img', { src: r.c.img || 'img/rel/' + r.c.id + '.jpg', alt: '', loading: 'lazy' }), el('b', { text: r.title }), el('span', { text: r.year })];
+    var inner = [el('img', { src: r.c.img || 'img/rel/' + r.c.id + '.jpg', alt: '', loading: 'lazy' })].concat(caption(r));
     var tile = r.page ? el('a', { href: r.page }, inner) : el('button', { type: 'button', 'aria-expanded': 'false' }, inner);
     if (!r.page) { tile.addEventListener('click', function () { openRelease(r, tile); }); tiles[r.c.id] = tile; }
     grid.appendChild(el('li', {}, [tile]));
@@ -172,7 +176,7 @@ if (withList) {
   var who = withList.getAttribute('data-with');
   releaseList().forEach(function (r) {
     if ((r.title + ' ' + r.credits).indexOf(who) < 0 || !r.c) return;
-    withList.appendChild(el('li', {}, [el('a', { href: 'releases.html#' + r.c.id }, [el('img', { src: r.c.img || 'img/rel/' + r.c.id + '.jpg', alt: '', loading: 'lazy' }), el('b', { text: r.title }), el('span', { text: r.year })])]));
+    withList.appendChild(el('li', {}, [el('a', { href: 'releases.html#' + r.c.id }, [el('img', { src: r.c.img || 'img/rel/' + r.c.id + '.jpg', alt: '', loading: 'lazy' })].concat(caption(r)))]));
   });
   var dates = document.getElementById('with-dates');
   EVENTS.forEach(function (e) {
