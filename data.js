@@ -194,10 +194,10 @@ var RELEASES = [
 ];
 
 var DISCO = [
-  /* Newest year on top: it is also the "Listen" on the front page. To play it on the site itself, add a sound file at the end:
-     ['2026', '', 'https://...', 'img/lmo-2026.jpg', 'audio/the-last-minute-of-2026.mp3'], */
+  /* Newest year on top: it is also the "Listen" on the front page. To play it on the site itself, add a video or sound file at the end:
+     ['2026', '', 'https://...', 'img/lmo-2026.jpg', 'video/the-last-minute-of-2026.mp4'], */
   ['The Last Minute Of', 'annual series · one minute of sound from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
-    ['2025', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2025', 'img/lmo-2025.jpg'],
+    ['2025', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2025', 'img/lmo-2025.jpg', 'video/the-last-minute-of-2025.mp4'],
     ['2024', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2024', 'img/lmo-2024.jpg'],
     ['2023', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2023', 'img/lmo-2023.jpg'],
     ['2022', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2022', 'img/lmo-2022.jpg'],

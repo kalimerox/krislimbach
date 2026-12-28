@@ -235,19 +235,34 @@ if (front) {
   if (f[2]) front.appendChild(el('figcaption', {}, [el('a', { href: f[3], text: f[2] })]));
 }
 
-/* Listen: always the newest Last Minute Of. Plays here if there is a sound file, otherwise opens Bandcamp */
+/* Listen: always the newest Last Minute Of. With a video or sound file it plays on the site:
+   on the front page it takes the place of the picture and gives it back at the end. Without a file it opens Bandcamp */
 var listen = document.getElementById('listen');
 if (listen) {
   var minutes = DISCO.filter(function (d) { return d[0] === 'The Last Minute Of'; })[0][3];
   var m = minutes[0], title = 'The Last Minute Of ' + m[0];
+  var onBandcamp = function (text) { return el('a', { href: m[2], target: '_blank', rel: 'noopener', text: text }); };
   if (m[4]) {
-    var sound = new Audio(); sound.preload = 'none'; sound.src = m[4];
+    var film = null, wide = document.getElementById('front-img');
     var play = el('button', { type: 'button', text: 'Listen: ' + title });
-    play.addEventListener('click', function () { if (sound.paused) sound.play(); else sound.pause(); });
-    ['play', 'pause', 'ended'].forEach(function (ev) { sound.addEventListener(ev, function () { play.textContent = (sound.paused ? 'Listen: ' : 'Pause: ') + title; }); });
+    var label = function () { play.textContent = (film && !film.paused ? 'Pause: ' : 'Listen: ') + title; };
+    var close = function () { film.remove(); film = null; if (wide) wide.classList.remove('playing'); label(); };
+    play.addEventListener('click', function () {
+      if (film) { if (film.paused) film.play(); else film.pause(); return; }
+      film = el('video', { src: m[4], poster: m[3], playsinline: '', 'aria-label': title });
+      film.addEventListener('play', label);
+      film.addEventListener('pause', label);
+      film.addEventListener('ended', close);
+      film.addEventListener('click', function () { if (film.paused) film.play(); else film.pause(); });
+      if (wide) { wide.classList.add('playing'); wide.insertBefore(film, wide.firstChild); } else listen.parentNode.insertBefore(film, listen.nextSibling);
+      var started = film.play();
+      if (started) started.catch(function () {});
+      if (film.getBoundingClientRect().top < 0) film.scrollIntoView({ block: 'center' });
+    });
     listen.appendChild(play);
+    listen.appendChild(onBandcamp('Bandcamp'));
   } else {
-    listen.appendChild(el('a', { href: m[2], target: '_blank', rel: 'noopener', text: 'Listen: ' + title }));
+    listen.appendChild(onBandcamp('Listen: ' + title));
   }
   var all = document.getElementById('minutes');
   if (all) minutes.forEach(function (p) {

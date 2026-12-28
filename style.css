@@ -434,3 +434,10 @@ body { font-size: 16px; }
 .log-img.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .log-img img { width: auto; max-width: 100%; height: auto; max-height: 520px; }
 @media (max-width: 700px) { .entry { grid-template-columns: minmax(0, 1fr); } }
+
+/* The Last Minute Of, playing */
+.listen { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.listen button + a { color: var(--ink-soft); text-decoration-color: var(--ink-faint); }
+.front-img.playing img, .front-img.playing figcaption { display: none; }
+.front-img video { display: block; width: 100%; aspect-ratio: 1800 / 1213; object-fit: contain; cursor: pointer; }
+.proj-text video { display: block; width: 100%; max-width: 480px; margin-top: 24px; cursor: pointer; }
