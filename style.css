@@ -385,7 +385,7 @@ footer a:hover { color: var(--accent); }
 /* Scanning tunneling microscope picture behind the front page and the archive */
 .stm { background: transparent; }
 html:has(.stm) { background: var(--bg-deep); }
-.stm::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(21,12,16,.62), rgba(21,12,16,.62)), url('img/stm.jpg') center / cover no-repeat; }
+.stm::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(21,12,16,.76), rgba(21,12,16,.76)), url('img/stm.jpg') center / cover no-repeat; }
 .stm .bar { position: static; background: transparent; border-bottom: 0; }
 .stm footer { background: transparent; border-top: 0; }
 .stm .links a, .stm .filters button, .stm .finder input::placeholder, .stm .latest time, .stm .label, .stm .year li time, .stm .year li small, .stm .year h4 small, .stm footer .wrap, .stm footer a { color: var(--ink-soft); }
