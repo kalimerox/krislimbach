@@ -473,3 +473,6 @@ body { font-size: 16px; }
 .with-dates a { color: inherit; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
 .with-dates a:hover { color: var(--accent); }
 @media (max-width: 700px) { .covers.small { grid-template-columns: repeat(2, minmax(0, 1fr)); } .with-dates li { grid-template-columns: minmax(0, 1fr); gap: 2px; } .rel-close { top: 28px; background: var(--bg); } .rel-panel > img { max-height: 60vh; object-fit: contain; object-position: left; } }
+
+.portraits { margin: 0; }
+.portraits figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-mute); }

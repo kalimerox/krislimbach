@@ -271,14 +271,23 @@ if (full) {
   fromHash();
 }
 
-/* Front page picture: a new one on the first of each month, the same for everybody. Order: list FRONT in data.js, December 2026 is the first one */
+/* Pictures that change on the first of each month, the same for everybody. December 2026 shows the first one of the list */
+function ofTheMonth(list) {
+  var month = Number(today.slice(0, 4)) * 12 + Number(today.slice(5, 7)) - (2026 * 12 + 12);
+  return list[((month % list.length) + list.length) % list.length];
+}
+/* The caption line is always there, so the page keeps the same height */
 var front = document.getElementById('front-img');
 if (front) {
-  var month = Number(today.slice(0, 4)) * 12 + Number(today.slice(5, 7)) - (2026 * 12 + 12);
-  var f = FRONT[((month % FRONT.length) + FRONT.length) % FRONT.length];
+  var f = ofTheMonth(FRONT);
   front.appendChild(el('img', { src: f[0], width: '1800', height: '1213', alt: f[1] }));
-  /* the caption line is always there, so the page keeps the same height */
   front.appendChild(el('figcaption', {}, [f[2] ? el('a', { href: f[3], text: f[2] }) : document.createTextNode('\u00a0'), document.createTextNode(f[4] ? ' · ' + f[4] : '')]));
+}
+var portrait = document.getElementById('portrait');
+if (portrait) {
+  var p = ofTheMonth(PORTRAITS);
+  portrait.appendChild(el('img', { class: 'portrait', src: p[0], alt: p[1], style: 'object-position: ' + (p[3] || '50% 50%') }));
+  portrait.appendChild(el('figcaption', { text: p[2] || '\u00a0' }));
 }
 
 /* Listen: always the newest Last Minute Of. With a video or sound file it plays on the site:

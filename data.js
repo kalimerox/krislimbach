@@ -283,3 +283,10 @@ var COVERS = {
   'Four Corners of the Night': { id: 'four-corners', player: 'album=3695872224', links: [['Staaltape', 'http://staaltape.wordpress.com/four-corners-of-the-night/']] },
   '2(3), incomplete triptychs': { id: 'incomplete-triptychs', player: 'album=949459839', links: [['Review: “The White Cube”, The Sound Projector', 'http://www.thesoundprojector.com/2013/09/09/the-white-cube/']] }
 };
+
+/* About page: one of these portraits per month. File, description, photographer, part of the picture to show */
+var PORTRAITS = [
+  ['img/portrait.jpg', 'Black and white portrait of Kris Limbach in a dark room, a T-shirt with dotted letters', '', '80% 30%'],
+  ['img/portrait-tatv.jpg', 'Double exposure of Kris Limbach at the controls of T.A.T.V. in front of a brick wall', ''],
+  ['img/portrait-insonora.jpg', 'Kris Limbach bent over his instruments between candles, IN-SONORA 2026', 'photo: Victoria Manjón-Cabeza']
+];
