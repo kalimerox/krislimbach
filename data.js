@@ -254,6 +254,7 @@ var DISCO = [
 ];
 
 // Interviews and recordings, shown near the end of the archive: ['title', 'details', 'year', 'link'], newest first.
+// Optional fifth item instead of a link: { text: ['paragraph', 'paragraph'], links: [['name', 'link']] }, opens on click.
 var INTERVIEWS = [
   ['Electronic Tuesday', 'Radio 1 Prague · one hour, on Mixcloud', '2026', 'https://www.mixcloud.com/Radio1Prague/electronic-tuesday-16-06-2026-kris-limbach-interview/'],
   ['Can artistic research define the undefinable?', 'panel with Aimée Portioli (Grand River) & Satch Hoyt, moderated by Emma Lo · M.A. Symposium, Catalyst Berlin · video', '2024', 'https://www.youtube.com/watch?v=XRzkY9PyCHg'],
@@ -273,6 +274,10 @@ var RECORDINGS = [
   ['Samhain', 'live at Samhain Festival, Blanca · on Bandcamp', '2021', 'https://vultureculturelabel.bandcamp.com/track/samhain'],
   ['T.A.T.V. #2', 'with Rieko Okuda & Hopek Quirin · live at Ausland · video', '2021', 'https://www.youtube.com/watch?v=wokWVEWX310'],
   ['Experimentik #40', 'with Rinus van Alebeek · video', '2021', 'https://www.youtube.com/watch?v=oupL54Z39mQ'],
+  ['Solo Drum Studies (not intended) for the public', 'I to VII, June to August 2020 · videos', '2020', '', {
+    text: ['I haven’t played live for a long time with some rare exceptions, though drumming remains a personal practice I return to once in a while throughout the years. This is not meant to be a “performance”. For you it could be a live-along video: the vid plays while you keep cleaning up your room, write a mail or have lunch, do the dishes or even vacuum clean your home!',
+      'These snippets are not made to be watched attentively from beginning to end. They’re just snippets of my personal drumming routine I established during the first wave.'],
+    links: [['I', 'https://www.youtube.com/watch?v=QybRN0V5K44'], ['II', 'https://www.youtube.com/watch?v=2hC_WlZ3owE'], ['III', 'https://www.youtube.com/watch?v=W1StxIX3xrc'], ['IV', 'https://www.youtube.com/watch?v=wLmEmigdQHs'], ['V', 'https://www.youtube.com/watch?v=1IUC8RNo22U'], ['VI', 'https://www.youtube.com/watch?v=3BSRah6PqtU'], ['VII', 'https://www.youtube.com/watch?v=yrQ2vTkUKuA']] }],
   ['#RuidoVirico_05', 'with Hopek Quirin & Rieko Okuda · streaming festival by Audiotalaia', '2020', 'http://www.audiotalaia.net/2020/04/ruidovirico05.html'],
   ['T.A.T.V. 1', 'with Agente Costura · live at Ausland · video', '2020', 'https://www.youtube.com/watch?v=tPG4_cJ9uzY'],
   ['Performance for film and tapes', 'excerpt, IN-SONORA, La Casa Encendida, Madrid · video', '2018', 'https://www.youtube.com/watch?v=bFvFd_CAcZg'],

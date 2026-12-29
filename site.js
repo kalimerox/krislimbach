@@ -281,8 +281,13 @@ if (full) {
       }));
     });
     [['Interviews', INTERVIEWS, 'listen', 'interview'], ['Live & other recordings', RECORDINGS, 'listen', 'live recording'], ['Mastering', MASTERED, 'mastering', 'mastering']].forEach(function (g) {
-      var rows = g[1].filter(function (m) { return hit(m[2] + ' ' + g[3] + ' ' + m[0] + ' ' + m[1], [g[2]]); });
+      var rows = g[1].filter(function (m) { return hit(m[2] + ' ' + g[3] + ' ' + m[0] + ' ' + m[1] + (m[4] ? ' ' + m[4].text.join(' ') : ''), [g[2]]); });
       if (rows.length) full.appendChild(el('div', { class: 'year' }, [el('h2', { text: g[0] }), el('ul', {}, rows.map(function (m) {
+        if (m[4]) return el('li', {}, [el('time', { text: m[2] }), el('details', { class: 'more-text' }, [
+          el('summary', { class: 'rel-line' }, [el('b', { text: m[0] }), el('span', { text: m[1] })])
+        ].concat(m[4].text.map(function (t) { return el('p', { text: t }); }), [
+          el('p', { class: 'more-links' }, m[4].links.map(function (l) { return el('a', { href: l[1], target: '_blank', rel: 'noopener', 'aria-label': m[0] + ' ' + l[0], text: l[0] }); }))
+        ]))]);
         return el('li', {}, [el('time', { text: m[2] }), el('span', { class: 'rel-line' }, [m[3] ? el('a', { href: m[3], target: '_blank', rel: 'noopener', text: m[0] }) : el('b', { text: m[0] }), el('span', { text: m[1] })])]);
       }))]));
     });

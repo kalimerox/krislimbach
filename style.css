@@ -543,3 +543,15 @@ body { font-size: 16px; }
 /* Player: black bars around wide films instead of white */
 .vid:has(iframe) { background: #000; }
 .vid iframe { color-scheme: light; background: #000; }
+
+/* Archive: a line that opens a text on click */
+.more-text summary { cursor: pointer; list-style: none; }
+.more-text summary::-webkit-details-marker { display: none; }
+.more-text summary b { text-decoration: underline; text-decoration-color: var(--ink-faint); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.more-text summary:hover b { color: var(--accent); }
+.more-text summary b::after { content: " +"; display: inline-block; margin-left: 7px; color: var(--accent); }
+.more-text[open] summary b::after { content: " \2212"; }
+.more-text p { max-width: 62ch; margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink-soft); }
+.more-text .more-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-block: 14px 10px; }
+.more-text .more-links a { color: var(--ink); text-underline-offset: 4px; }
+.more-text .more-links a:hover { color: var(--accent); }
