@@ -540,3 +540,6 @@ body { font-size: 16px; }
 .more-works a:hover { color: var(--accent); }
 @media (max-width: 700px) { .featured { grid-template-columns: minmax(0, 1fr); gap: 36px; } .featured b { font-size: 19px; } .more-works { margin-top: 48px; } }
 .nl .nl-intro { margin: 0 0 20px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
+/* Player: black bars around wide films instead of white */
+.vid:has(iframe) { background: #000; }
+.vid iframe { color-scheme: light; background: #000; }
