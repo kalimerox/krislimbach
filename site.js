@@ -306,7 +306,11 @@ if (full) {
 }
 
 /* Pictures that change on the first of each month, the same for everybody. December 2026 shows the first one of the list */
+/* A sixth item (1 to 12) ties a picture to that month of every year, the others take turns */
 function ofTheMonth(list) {
+  var fixed = list.filter(function (x) { return x[5] === Number(today.slice(5, 7)); })[0];
+  if (fixed) return fixed;
+  list = list.filter(function (x) { return !x[5]; });
   var month = Number(today.slice(0, 4)) * 12 + Number(today.slice(5, 7)) - (2026 * 12 + 12);
   return list[((month % list.length) + list.length) % list.length];
 }
