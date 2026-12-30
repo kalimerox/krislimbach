@@ -35,10 +35,21 @@
           <p>This project is inspired by postmodern literature and its fragmentation of narration. Books like Rayuela by Julio Cortázar or Gravity’s Rainbow by Thomas Pynchon show a puzzled, nonlinear reality that can be read in different ways. Like in a landscape, there are different ways to move from point A to point B. These various trajectories describe different stories that will lead to multiple conclusions and thoughts.</p>
           <p>These postmodern ideas harmonize well with the path integral theories of quantum electrodynamics, mainly developed by Richard Feynman, that revolutionized physics. A time dependency couples the sound sculpture with the observer, merging both into a single unit.</p>
           <p>The idea was to have, like in a path integral, various ways of listening.</p>
+          <h4 class="sub" style="margin-top: 36px">Sounds from the ranch</h4>
+          <ul class="editions">
+            <li><b>slowly moving hammock</b><span>16 September 2012</span><audio controls preload="none" src="https://archive.org/download/aporee_14847_17311/120916nachmittaghaengemattewavSOXCONVERTED.mp3" aria-label="slowly moving hammock" style="display: block; width: 100%; height: 34px; margin-top: 8px; color-scheme: dark"></audio></li>
+            <li><b>crickets and high pitched sounds at night</b><span>21 September 2012</span><audio controls preload="none" src="https://archive.org/download/aporee_14869_17337/120921kricketsatnighthighpitchedsounds.mp3" aria-label="crickets and high pitched sounds at night" style="display: block; width: 100%; height: 34px; margin-top: 8px; color-scheme: dark"></audio></li>
+            <li><b>grapes coming out of the machine at the harvest</b><span>24 September 2012</span><audio controls preload="none" src="https://archive.org/download/aporee_14870_17338/120924harvestgrapescomingoutofthemachine.mp3" aria-label="grapes coming out of the machine at the harvest" style="display: block; width: 100%; height: 34px; margin-top: 8px; color-scheme: dark"></audio></li>
+            <li><b>3 canoes passing by on the Russian River</b><span>5 October 2012</span><audio controls preload="none" src="https://archive.org/download/aporee_14969_17442/12100510343canoosrussianriver.mp3" aria-label="3 canoes passing by on the Russian River" style="display: block; width: 100%; height: 34px; margin-top: 8px; color-scheme: dark"></audio></li>
+            <li><b>owls communicate very subtle</b><span>10 October 2012</span><audio controls preload="none" src="https://archive.org/download/aporee_15000_17481/owleswispering.mp3" aria-label="owls communicate very subtle" style="display: block; width: 100%; height: 34px; margin-top: 8px; color-scheme: dark"></audio></li>
+            <li><b>first autumn rain</b><span>22 October 2012</span><audio controls preload="none" src="https://archive.org/download/aporee_15185_17712/1210221077firstrainaththeranch.mp3" aria-label="first autumn rain" style="display: block; width: 100%; height: 34px; margin-top: 8px; color-scheme: dark"></audio></li>
+          </ul>
+          <p class="photo-note" style="margin: 12px 0 0; font-size: 14px">Field recordings by Kris Limbach for radio aporee. The sound loads from the Internet Archive when you press play.</p>
         </div>
         <div class="proj-side">
           <h4 class="sub">Ways of listening</h4>
           <ul class="editions">
+            <li><a href="https://aporee.org/maps/?loc=14869" target="_blank" rel="noopener">The soundmap</a><span>2012 · field recordings from the ranch, on radio aporee maps</span></li>
             <li><a href="https://aporee.org/mfm/web/" target="_blank" rel="noopener">The walk online</a><span>2012 · the map with the paths, on aporee</span></li>
             <li><a href="https://www.mixcloud.com/krislimbach/re-record-a-path-through-sonic-landscapes/" target="_blank" rel="noopener">¡RE-record! A path through sonic landscapes</a><span>2012 · a mix of re-recordings of the contributions, for Radio Residue, 75 min</span></li>
             <li><a href="https://frameworkradio.net/2012/12/401-2012-12-16/" target="_blank" rel="noopener">framework:afield</a><span>2012 · a “remix” of the sonic walks, framework radio</span></li>
@@ -145,5 +156,6 @@
 
 <script src="data.js?v=20261230b"></script>
 <script src="site.js?v=20261230b"></script>
+<script>document.addEventListener('play', function (e) { document.querySelectorAll('audio').forEach(function (a) { if (a !== e.target) a.pause(); }); }, true);</script>
 </body>
 </html>
