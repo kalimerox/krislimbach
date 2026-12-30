@@ -27,7 +27,7 @@ var WORKS = [
   ['begin _if_ ()', 'series of compositions', 'begin-if.html', 'sound'],
   ['Full Album', 'solo album', 'full-album.html', 'sound'],
   ['The Last Minute Of', 'annual series', 'the-last-minute-of.html', 'sound'],
-  ['The February Tapes', 'tapes', 'february-tapes.html', 'sound'],
+  ['The February Tapes', 'tapes', 'february-tapes.html', 'sound', 'archive only'],
   ['Sonic Landscape Interventions', 'sound art', 'sonic-landscape-interventions.html', 'sound', 'archive only'],
   ['Sound for film', 'sound design and mix', 'sound-for-film.html', 'sound film'],
   ['T.A.T.V.', 'expanded television festival', 'tatv.html', 'curating'],
