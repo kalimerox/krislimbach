@@ -34,6 +34,7 @@ var WORKS = [
   ['emitter micro', 'label and festival', 'emitter-micro.html', 'curating'],
   ['With Hopek Quirin', 'duo and collaborations', 'hopek-quirin.html', 'sound live'],
   ['With John Bock', 'music and performance, since 2007', 'john-bock.html', 'sound film'],
+  ['Kap Hoorn', 'performance with KOIKATE, 2016', 'kap-hoorn.html', 'live', 'archive only'],
   ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
   ['Workshops', 'workshops', 'workshops.html', 'teaching']
 ];
@@ -132,7 +133,7 @@ var EVENTS = [
   ['2016','9 Nov','The Lost Color at MEM Experimental Arts Festival, Bilbao'],
   ['2016','4/6 Nov','Tape workshop “Obscure Tape Releases”, Centro Negra, Blanca', { 'Obscure Tape Releases': 'https://vultureculturelabel.tumblr.com/' }],
   ['2016','7 Oct','Concert with Agente Costura and Rieko Okuda at DAT Festival'],
-  ['2016','Sep','KAP HOORN, performance by KOIKATE feat. Daniel Hinojo / Kris Limbach, Theaterdiscounter Berlin', { 'Theaterdiscounter': 'https://web.archive.org/web/20160909060015/https://td.berlin/stuecke/kap-hoorn' }],
+  ['2016','16/24 Sep','Kap Hoorn, performance by KOIKATE feat. Daniel Hinojo and Kris Limbach, with Gordon Kampe and LUX:NM, Theaterdiscounter, Berlin', { 'Kap Hoorn': 'kap-hoorn.html' }],
   ['2016','2/4 Sep','The Lost Color at INTERFERENCE Light Art Festival, Kishlet el-Attarin, Tunis', { 'INTERFERENCE Light Art Festival': 'https://2016.intunis.net/kris-limbach/' }],
   ['2016','20 Aug','Radio On with Coco, Rinus van Alebeek and Adrian Shephard'],
   ['2016','13 Jul','Trio with Pierce Warnecke and Hopek Quirin at Spektrum, with Astma (Olga Nosova & Alexei Borisov) and Sczrs', { 'Spektrum': 'https://spektrumberlin.org/events/detail/pierce-warnecke-anton-mobin-kris-limbach-hopek-quirin-alexei-borisov-174.html' }],
