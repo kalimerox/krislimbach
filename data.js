@@ -36,6 +36,7 @@ var WORKS = [
   ['With John Bock', 'music and performance, since 2007', 'john-bock.html', 'sound film'],
   ['Kap Hoorn', 'performance with KOIKATE, 2016', 'kap-hoorn.html', 'live', 'archive only'],
   ['Cuento incompleto', 'Super 8, 1984 to 2004', 'early-years.html#cuento-incompleto', 'film', 'archive only'],
+  ['Fungus circuits', 'drawings and texts, since 2019', 'fungus-circuits.html', 'exhibition', 'archive only'],
   ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
   ['Martial Arts vs. Contemporary Arts', 'workshop series', 'martial-arts.html', 'teaching'],
   ['Workshops', 'workshops', 'workshops.html', 'teaching']
@@ -94,7 +95,7 @@ var EVENTS = [
   ['2021','21 Nov','10800 Pixel at Piksel Festival, Bergen', { 'Piksel Festival': 'https://21.piksel.no/category/live-sunday/' }],
   ['2021','6/8 Nov','“Miradas Exquisitas” at Festival de Cine Gallo Pedro, Almería'],
   ['2021','30 Oct','10800 Pixel at Samhain Festival, Blanca · poster', { 'poster': 'img/samhain-2021.jpg', 'Samhain Festival': 'https://aadk.es/ruralidades-cosmopolitas/' }],
-  ['2021','Apr/May','window interface #11, micro residency at Liebig12: Pilzschaltkreise (fungus circuits)'],
+  ['2021','Apr/May','window interface #11, micro residency at Liebig12: Pilzschaltkreise (fungus circuits)', { 'fungus circuits': 'fungus-circuits.html' }],
   ['2021','26/28 Feb','T.A.T.V. #2, Temporary Autonomous Television, three day streaming experiment at Ausland, funded by Initiative Neue Musik Berlin', { 'Ausland': 'https://ausland.berlin/event/ttv-2-streaming' }],
   ['2021','20 Jan','Duo with Rinus van Alebeek at Experimentik'],
   ['2020','14 Oct','Audiosfera. Experimentación sonora 1980-2020, exhibition curated by Francisco López, Museo Reina Sofía, Madrid (until 15 Feb 2021)', { 'Museo Reina Sofía': 'https://www.museoreinasofia.es/en/exhibitions/audiosphere' }],
