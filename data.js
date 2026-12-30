@@ -46,7 +46,7 @@ var EVENTS = [
   ['2026','29/31 May','T.A.T.V. #6 at Galiläakirche, Berlin, with John Bock, Ployz, Teresa Riemann, Jasmin Guffond, JD Zazie, Maria Camila Agudelo, Liz Kosack and Niko de Paula Lefort, with an evening in memory of Hopek Quirin', { 'Galiläakirche': 'https://www.field-notes.berlin/en/kalender/tatv-6-temporary-autonomous-tele-vision' }],
   ['2026','8 May','Performance at frictive frequencies, Ausland'],
   ['2026','16 Apr','Performance for film at Shorties, Madame Claude, Berlin'],
-  ['2026','26/27 Mar','Vertical Movements at IN-SONORA, El Réplika Teatro, Madrid', { 'IN-SONORA': 'https://in-sonora.org/' }],
+  ['2026','28 Mar','Vertical Movements at IN-SONORA, El Réplika Teatro, Madrid', { 'IN-SONORA': 'https://in-sonora.org/' }],
   ['2026','14 Feb','Feedback for the last Shelter with Ployz at Lonja Negra, Murcia', { 'Lonja Negra': 'https://www.instagram.com/lonja_negra/' }],
   ['2026','29 Jan','Performance for film, Richten 25'],
   ['2025','10 Dec','Performance for film at this is Not LOOPSIDER, Backsteinboot', { 'Backsteinboot': 'https://bsky.app/profile/krisli.bsky.social/post/3m5wl4bb5h22s' }],
