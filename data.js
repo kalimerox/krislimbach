@@ -326,7 +326,8 @@ var FRONT = [
   ['img/front-vertical-movements.jpg', 'Hands on cables and small devices between candles, a laptop in front', 'Vertical Movements', 'vertical-movements.html', 'photo: Victoria Manjón-Cabeza'],
   ['img/lost-color-landscape.jpg', 'A woman in white standing in a burnt landscape, mountains in the haze', 'The Lost Color', 'the-lost-color.html'],
   ['img/ployz-shelter.jpg', 'Live performance in a dark church, a projected shape above', 'Feedback for the last Shelter, with Ployz', 'feedback-for-the-last-shelter.html'],
-  ['img/airports-still.jpg', 'Film still in amber: blurred silhouette of a statue, film emulsion bubbling', 'Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html']
+  ['img/airports-still.jpg', 'Film still in amber: blurred silhouette of a statue, film emulsion bubbling', 'Music for Dysfunctional Airports', 'music-for-dysfunctional-airports.html'],
+  ['img/front-origin-of-stillness.jpg', 'Kris Limbach with headphones and a cable in the mudflats at dusk, two small figures and a light on the horizon', 'The Origin of Stillness, 2014', 'archive.html']
 ];
 
 /* va: true = a compilation, shows "various artists" under the cover and in the archive */
