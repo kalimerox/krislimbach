@@ -259,8 +259,8 @@ var INTERVIEWS = [
   ['Electronic Tuesday', 'Radio 1 Prague · one hour, on Mixcloud', '2026', 'https://www.mixcloud.com/Radio1Prague/electronic-tuesday-16-06-2026-kris-limbach-interview/'],
   ['Can artistic research define the undefinable?', 'panel with Aimée Portioli (Grand River) & Satch Hoyt, moderated by Emma Lo · M.A. Symposium, Catalyst Berlin · video', '2024', 'https://www.youtube.com/watch?v=XRzkY9PyCHg'],
   ['this is my name', 'book by alpha kartsaki on choosing a new name, with a long interview with Kris Limbach · edition assemblage', '2022', 'https://www.edition-assemblage.de/en/books/this-is-my-name/'],
-  ['Extra! Charla con Kris Limbach', 'with Edu Comelles, Audiotalaia · in Spanish, video', '2021', 'https://www.youtube.com/watch?v=gnJ1sXmqqyY'],
-  ['Entrevista con Kris Limbach', 'by Sergio Sánchez, Sul Ponticello · in Spanish', '2018', 'https://3epoca.sulponticello.com/entrevista-con-kris-limbach/'],
+  ['Extra! Charla con Kris Limbach', 'con Edu Comelles, Audiotalaia · vídeo', '2021', 'https://www.youtube.com/watch?v=gnJ1sXmqqyY'],
+  ['Entrevista con Kris Limbach', 'por Sergio Sánchez, Sul Ponticello · «Entiendo más los visuales como si fueran un instrumento»', '2018', 'https://3epoca.sulponticello.com/entrevista-con-kris-limbach/'],
   ['Interview with Coco and Kris Limbach', 'by Adrian Shephard, Radio On Berlin · about The Lost Color', '2016', 'https://www.radio-on-berlin.com/interview-with-coco-and-kris-limbach/'],
   ['Toeval is het gereedschap van Kris Limbach', 'Gonzo Circus #130 · in Dutch', '2015', 'https://www.gonzocircus.com/magazine/toeval-is-het-gereedschap-van-kris-limbach/']
 ];
