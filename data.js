@@ -193,7 +193,7 @@ var EVENTS = [
   ['2012','16 Jun','Pierce Warnecke, Yair Elazar Glotman, Kris Limbach live at FEED'],
   ['2012','28 May','Live at Las Panzas, Barcelona'],
   ['2012','17/18 May','Incidencia Sonora at C’est La Vie, Madrid, with Dario Moratilla, Miguel A. Garcia, Seijiro Murayama, Jorge Vicario, Aldous W. Baxter and Joseph F. Squider, co-organised by Marie Lourties and Kris Limbach', { 'Incidencia Sonora': 'https://www.youtube.com/watch?v=vNaQLj-Rg0s' }],
-  ['2012','19 Apr','Pierce Warnecke & Kris Limbach at Musikinstrumenten-Museum Berlin'],
+  ['2012','19 Apr','Duo with Pierce Warnecke (electronic sound, tapes, water, objects) at the finissage of “Tastenspiele”, Curt-Sachs-Saal, Musikinstrumenten-Museum Berlin, with Fanny Rieber and SCHWUND · poster', { '“Tastenspiele”': 'https://www.sim.spk-berlin.de/tastenspiele_-_transformationen_des_klaviers_in_musik_und_kunst_nach_1940_1210.html', 'poster': 'img/tastenspiele-2012.jpg' }],
   ['2012','25 Feb','Das kleine Fieldrecordings Festival, Berlin'],
   ['2012','23 Feb','With Anton Mobin, Julian Bonequi, Pierce Warnecke and Aude Françoise at KuLe, Berlin'],
   ['2011','25/27 Nov','Duo with Pierce Warnecke at the first emitter micro festival, emitter19 studios, Berlin', { 'emitter micro festival': 'https://emittermicro.wordpress.com/festival/festival-emitter-micro-2011/' }],
