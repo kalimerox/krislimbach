@@ -173,7 +173,7 @@ var EVENTS = [
   ['2014','3 Apr','Dark Stations: Kim Cascone, Hopek Quirin & Kris Limbach at Taborkirche'],
   ['2014','28 Mar','Opening performance at Rosalux, Berlin, with Guido Henneböhl and Hopek Quirin'],
   ['2014','22 Mar','Panoptik at VIDEOFORMES, Clermont-Ferrand', { 'VIDEOFORMES': 'https://videoformes.jimdofree.com/archives-videoformes/festival-2014/nuit-des-arts-electroniques/' }],
-  ['2014','7 Mar','Panoptik at Holzmund #3, Antje Oeklesund, Berlin'],
+  ['2014','7 Mar','Panoptik at Holzmund #3, Antje Øklesund, Berlin, with Daniele Antezza, Beb.Welten and eftechr · photo by Christina Palitzsch', { 'photo by Christina Palitzsch': 'img/panoptik-holzmund-2014.jpg' }],
   ['2014','1 Mar','trans e missions: drei duos at Liebig12, duo with Pierce Warnecke, with Seiji Morimoto & Makoto Oshiro and Paul Roth & Ian Douglas-Moore', { 'trans e missions: drei duos': 'https://emittermicro.wordpress.com/2014/02/19/trans-e-missions-liebig12-01-03-2014/' }],
   ['2013','1 Nov','Solo at Tiefgrund, Salon Bruit'],
   ['2013','20 Oct','Dark Stations with Kim Cascone, Hopek Quirin & Kris Limbach at Taborkirche', { 'Dark Stations': 'https://www.digitalinberlin.de/kim-cascone-dark-station-tabor-kirche-berlin-2013/' }],
