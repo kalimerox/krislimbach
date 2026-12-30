@@ -35,6 +35,7 @@ var WORKS = [
   ['With Hopek Quirin', 'duo and collaborations', 'hopek-quirin.html', 'sound live'],
   ['With John Bock', 'music and performance, since 2007', 'john-bock.html', 'sound film'],
   ['Kap Hoorn', 'performance with KOIKATE, 2016', 'kap-hoorn.html', 'live', 'archive only'],
+  ['Cuento incompleto', 'Super 8, 1984 to 2004', 'early-years.html#cuento-incompleto', 'film', 'archive only'],
   ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
   ['Workshops', 'workshops', 'workshops.html', 'teaching']
 ];
