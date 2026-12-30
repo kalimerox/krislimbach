@@ -320,7 +320,7 @@ var MASTERED = [
 
 /* Front page: one of these pictures per month. File, description, work, page, photographer */
 var FRONT = [
-  ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image'],
+  ['img/projector.jpg', 'Kris Limbach in silhouette, hand on a Super 8 projector, in front of a projected image', 'Panoptik', 'panoptik.html', 'photo: Merryl Messaoudi'],
   ['img/ohnmacht-still-4.jpg', 'Two women hold each other in a scrapyard in evening sun', 'Ohnmacht', 'ohnmacht.html'],
   ['img/front-full-album.jpg', 'Cover of Full Album, a dark landscape in blue with the title at the bottom', 'Full Album', 'full-album.html'],
   ['img/tatv-6-control.jpg', 'Control desk of T.A.T.V. 6 with cameras and screens in the Galiläakirche, a performer on stage', 'T.A.T.V. 6', 'tatv.html'],
