@@ -185,7 +185,7 @@ var EVENTS = [
   ['2013','24 Jul','Panoptik with “Paradigm Shift” at KW Berlin, on the same evening Transforma (Luke Bennett, Baris Hasselbach, Simon Krahl) & Yro with “Asynthome”, FEED series curated by Nick Meehan', { 'KW Berlin': 'https://www.kw-berlin.de/en/transforma-panoptik-feed-072413/' }],
   ['2013','19 Jun','Sound Inspectors live at Naherholung Sternchen, Berlin, with Jochen Arbeit, Anthony Donovan, Hopek Quirin, Thomas Zunk, Rinus van Alebeek and Pierce Warnecke · photo by Abraham Hurtado', { 'Sound Inspectors': 'https://www.digitalinberlin.de/sound-inspectors-naherholung-sternchen-berlin-2013/', 'photo by Abraham Hurtado': 'img/sound-inspectors-2013.jpg' }],
   ['2013','7 Jun','Panoptik at Liebig12'],
-  ['2013','9/11 May','emitter micro festival 2013 at Musikinstrumenten-Museum, Naherholung Sternchen and Ausland', { 'emitter micro festival 2013': 'https://emittermicro.wordpress.com/festival/emfestival2013/' }],
+  ['2013','9/11 May','emitter micro festival 2013 at Musikinstrumenten-Museum, Naherholung Sternchen and Ausland · photos', { 'photos': 'emitter-micro-2013.html', 'emitter micro festival 2013': 'https://emittermicro.wordpress.com/festival/emfestival2013/' }],
   ['2013','22 Feb','Panoptik, then called yBrid, at ZKU Berlin', { 'yBrid': 'https://archive.org/details/165DIYChurch' }],
   ['2013','26 Jan','Transmediale Vorspiel at emitter19, performance and installation with Marta Zapparoli, Seiji Morimoto and friends', { 'Transmediale Vorspiel': 'https://archive.transmediale.de/content/resource-003-p2p-vorspiel-programme-snapshots' }],
   ['2012','Nov/Dec','Duo with Miguel A. Garcia at Loophole and Sucked Orange'],
