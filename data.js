@@ -125,7 +125,7 @@ var EVENTS = [
   ['2017','19/21 May','emitter micro #4 at Ausland, Spektrum and Zukunft am Ostkreuz', { 'Ausland, Spektrum and Zukunft am Ostkreuz': 'https://www.digitalinberlin.de/emitter-micro-4-festival-for-sound-at-ausland-spektrum-zukunft-am-ostkreuz/' }],
   ['2017','30 Apr','Concert at Spektrum with Thanos Chrysakis & Guido Henneböhl, The Liz', { 'Spektrum': 'https://spektrumberlin.org/events/detail/thanos-chrysakis-guido-henneboehl-kris-limbach-the-liz-298.html' }],
   ['2017','25 Apr','The Lost Color, screening and performance with Jochen Arbeit at Z-inema, Berlin'],
-  ['2017','29/31 Mar','Obscure Tapes workshop at La Casa Encendida, Madrid', { 'La Casa Encendida': 'https://www.lacasaencendida.es/cursos/imagen-sonido/obscure-tape-releases-6717' }],
+  ['2017','29/31 Mar','Obscure Tape Releases, workshop at La Casa Encendida, Madrid', { 'Obscure Tape Releases': 'https://www.lacasaencendida.es/cultura/obscure-tape-releases' }],
   ['2017','2 Mar','The Lost Color, Berlin premiere at Spektrum, followed by Rieko Okuda & Hopek Quirin', { 'Spektrum': 'https://spektrumberlin.org/events/detail/kris-limbach-the-lost-color-rieko-okuda-hopek-quirin-272.html' }],
   ['2017','23 Feb','Performing for John Bock at Berlinische Galerie, with Lars Eidinger, Bibiana Beglau and Laurenz Leky', { 'Berlinische Galerie': 'https://berlinischegalerie.de/en/exhibition/john-bock/' }],
   ['2016','15/17 Dec','The Lost Color, screening and live performance at Licht Media Art Festival Friesland (NL)', { 'Licht Media Art Festival Friesland': 'https://web.archive.org/web/20200923002228/https://mediaartfriesland.nl/2016/kris-limbach/' }],
