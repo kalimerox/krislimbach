@@ -139,6 +139,8 @@ if (grid) {
     if (r.url) links.appendChild(link(r.url, /bandcamp|archive\.org|mixcloud|freemusic|earshelt/.test(r.url) ? 'Listen' : /yearbook/.test(r.url) ? 'Watch' : /thewire/.test(r.url) ? 'The Wire' : 'Label page'));
     (r.c.links || []).forEach(function (l) { links.appendChild(link(l[1], l[0])); });
     text.appendChild(links);
+    /* photos of the object: pics in COVERS, a click opens the large picture */
+    if (r.c.pics) text.appendChild(el('div', { class: 'rel-pics' }, r.c.pics.map(function (p, i) { var a = link(p, ''); a.target = '_blank'; a.rel = 'noopener'; a.appendChild(el('img', { src: p, alt: r.title + ', photo ' + (i + 1), loading: 'lazy' })); return a; })));
     if (r.c.player) {
       var box = el('div', { class: 'rel-play' }), b = el('button', { type: 'button', class: 'ghost', text: 'Play here' });
       box.appendChild(b); box.appendChild(el('p', { text: 'Loads the player from Bandcamp, which then receives your IP address and may set cookies.' }));
