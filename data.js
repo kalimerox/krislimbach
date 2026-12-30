@@ -85,6 +85,7 @@ var EVENTS = [
   ['2022','30 Jun','Spectral Evidence tape release concert with Rieko Okuda at Liebig12'],
   ['2022','12 Jun','T.A.T.V. #3.5 with Jeff Surak, DuChamp, Liz Kosack and Munsha at Liebig12'],
   ['2022','24 Mar','Performance at GLASS 刀3'],
+  ['2022','17 Mar','Camera for “come meet us”, zero point (Meg Stuart, Descha Daemgen & Abraham Hurtado), Berlin', { 'come meet us': 'https://vimeo.com/755442191' }],
   ['2022','11/13 Mar','T.A.T.V. #3 at Ausland, funded by Musikfonds', { 'Ausland': 'https://ausland.berlin/event/tatv3' }],
   ['2021','21 Nov','10800 Pixel at Piksel Festival, Bergen', { 'Piksel Festival': 'https://21.piksel.no/category/live-sunday/' }],
   ['2021','6/8 Nov','“Miradas Exquisitas” at Festival de Cine Gallo Pedro, Almería'],
