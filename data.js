@@ -155,7 +155,7 @@ var EVENTS = [
   ['2015','16 Mar','Performance at Kaleidoscope, Berlin'],
   ['2015','17 Feb','Loopsider III, performance for film and tapes'],
   ['2015','16 Jan','Scope Sessions, Transmediale Vorspiel'],
-  ['2014','10/12 Nov','The Origin of Stillness'],
+  ['2014','10/12 Nov','The Origin of Stillness, residency and film project in the Wadden mudflats, with Media Art Friesland and BUOG · photos: recording, cable', { 'The Origin of Stillness': 'https://www.persbureau-ameland.nl/dansen-in-het-wad', 'recording': 'img/origin-of-stillness-1.jpg', 'cable': 'img/origin-of-stillness-2.jpg' }],
   ['2014','5/7 Nov','Music for Dysfunctional Airports premiere, performance and workshop “Improvising on Film” at Media Art Friesland, Leeuwarden', { 'Leeuwarden': 'https://web.archive.org/web/20230922003201/https://noordelijkfilmfestival.nl/nieuws/nff35-veel-meer-dan-alleen-film/' }],
   ['2014','24 Oct','Improvising on film with Montoya Collective at Werkstadt Berlin'],
   ['2014','9 Oct','Talk and performance at Scope Session'],
