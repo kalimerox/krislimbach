@@ -44,8 +44,8 @@ var WORKS = [
 var EVENTS = [
   ['2027','30 Mar','Justine Leichtling & Kris Limbach at Cruce, arte y pensamiento contemporáneo, Madrid', { 'Cruce, arte y pensamiento contemporáneo': 'https://crucecontemporaneo.org/' }],
   ['2026','25 Nov','Performance for film and tapes at Music for Cinemas, Filmrauschpalast Moabit, Berlin'],
-  ['2026','Sep','Martial Arts vs. Contemporary Arts, workshop, AADK / Centro Negra, Blanca', { 'Martial Arts vs. Contemporary Arts': 'martial-arts.html' }],
   ['2026','3 Sep','Vertical Movements: feedback and multichannel diffusion, Richten 25', { 'Richten 25': 'https://richten25.de/events' }],
+  ['2026','Sep','Martial Arts vs. Contemporary Arts, workshop, AADK / Centro Negra, Blanca', { 'Martial Arts vs. Contemporary Arts': 'martial-arts.html' }],
   ['2026','2 Aug','Performance for film, tapes and feedback at Donau 115', { 'Donau 115': 'https://www.donau115.de/' }],
   ['2026','29/31 May','T.A.T.V. #6 at Galiläakirche, Berlin, with John Bock, Ployz, Teresa Riemann, Jasmin Guffond, JD Zazie, Maria Camila Agudelo, Liz Kosack and Niko de Paula Lefort, with an evening in memory of Hopek Quirin', { 'Galiläakirche': 'https://www.field-notes.berlin/en/kalender/tatv-6-temporary-autonomous-tele-vision' }],
   ['2026','8 May','Performance at frictive frequencies, Ausland'],
