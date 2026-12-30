@@ -377,5 +377,6 @@ var COVERS = {
 var PORTRAITS = [
   ['img/portrait.jpg', 'Black and white portrait of Kris Limbach in a dark room, a T-shirt with dotted letters', '', '80% 30%'],
   ['img/portrait-tatv.jpg', 'Double exposure of Kris Limbach at the controls of T.A.T.V. in front of a brick wall', ''],
-  ['img/portrait-insonora.jpg', 'Kris Limbach bent over his instruments between candles, IN-SONORA 2026', 'photo: Victoria Manjón-Cabeza']
+  ['img/portrait-insonora.jpg', 'Kris Limbach bent over his instruments between candles, IN-SONORA 2026', 'photo: Victoria Manjón-Cabeza'],
+  ['img/portrait-palms.jpg', 'Kris Limbach between dead palm trees in low sun, on the shoot of The Lost Color', 'photo: Lea Walloschke']
 ];
