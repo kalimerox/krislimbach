@@ -58,7 +58,7 @@ var EVENTS = [
   ['2025','14 Mar','Full Moon Sound Experience #7, Kunstraum Breitenbachplatz, Berlin'],
   ['2025','22 Jan','Concert at PAS with Girilal Baars, Rieko Okuda and Antti Virtaranta'],
   ['2024','21 Nov','Concert in Uppsala, Sweden', { 'Uppsala': 'https://www.omnikvariatet.se/' }],
-  ['2024','16 Nov','Installation Expanded Feedback Archives in the exhibition “How to End”, curated by Frans Lent, Dordrecht (NL)', { 'How to End': 'https://www.pictura.nl/' }],
+  ['2024','16 Nov','Installation Expanded Feedback Archives in the exhibition “How to End”, Pictura, Dordrecht (NL), until 22 December, with Diana Roig, Pim Palsgraaf, Josué Amador, Peter Terrin and Kamila Wolszczak, curated by Frans van Lent · invitation', { 'How to End': 'https://fransvanlent.nl/how-to-end/', 'invitation': 'img/how-to-end-2024.jpg' }],
   ['2024','26 Oct','Live at Borsig Amp Fest, Berlin'],
   ['2024','22 Oct','Duo with Marina Cyrino at Kühlspot Social Club'],
   ['2024','8 Sep','Vertical Movements with Rieko Okuda & Romain Bertheau at Organ Sequences, Taborkirche, Berlin'],
@@ -262,7 +262,7 @@ var INTERVIEWS = [
   ['Extra! Charla con Kris Limbach', 'con Edu Comelles, Audiotalaia · vídeo', '2021', 'https://www.youtube.com/watch?v=gnJ1sXmqqyY'],
   ['Entrevista con Kris Limbach', 'por Sergio Sánchez, Sul Ponticello · «Entiendo más los visuales como si fueran un instrumento»', '2018', 'https://3epoca.sulponticello.com/entrevista-con-kris-limbach/'],
   ['Interview with Coco and Kris Limbach', 'by Adrian Shephard, Radio On Berlin · about The Lost Color', '2016', 'https://www.radio-on-berlin.com/interview-with-coco-and-kris-limbach/'],
-  ['Toeval is het gereedschap van Kris Limbach', 'Gonzo Circus #130 · in Dutch', '2015', 'https://www.gonzocircus.com/magazine/toeval-is-het-gereedschap-van-kris-limbach/']
+  ['Toeval is het gereedschap van Kris Limbach', 'door Robert Muis, Gonzo Circus #130 · „Improvisatie en toeval benaderen de wijze waarop ik wil leven“', '2015', 'https://www.gonzocircus.com/magazine/toeval-is-het-gereedschap-van-kris-limbach/']
 ];
 var RECORDINGS = [
   ['Feedback for the last Shelter', 'with Ployz · live at T.A.T.V. #6 · video', '2026', 'https://www.youtube.com/watch?v=soLKqLcRKGQ'],
