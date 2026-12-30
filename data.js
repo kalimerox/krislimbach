@@ -37,6 +37,7 @@ var WORKS = [
   ['Kap Hoorn', 'performance with KOIKATE, 2016', 'kap-hoorn.html', 'live', 'archive only'],
   ['Cuento incompleto', 'Super 8, 1984 to 2004', 'early-years.html#cuento-incompleto', 'film', 'archive only'],
   ['Teaching', 'teaching and talks', 'teaching.html', 'teaching'],
+  ['Martial Arts vs. Contemporary Arts', 'workshop series', 'martial-arts.html', 'teaching'],
   ['Workshops', 'workshops', 'workshops.html', 'teaching']
 ];
 
@@ -108,7 +109,7 @@ var EVENTS = [
   ['2019','30 Apr','Concert Rieko Okuda, Hopek Quirin & Kris Limbach'],
   ['2019','9 Apr','120 Pixel at Monsanto Gema #1, Berlin'],
   ['2019','28 Mar','The Lost Color, screening and performances at Espacio B, Madrid'],
-  ['2019','16/17 Mar','Martial arts for artists, AADK / Centro Negra, Blanca', { 'AADK / Centro Negra': 'https://web.archive.org/web/20191210160923/http://aadk.es/noticias/artes-marciales-para-artistas-arte-contemporaneo-vs-artes-marciales/' }],
+  ['2019','16/17 Mar','Martial arts for artists, AADK / Centro Negra, Blanca', { 'Martial arts for artists': 'martial-arts.html', 'AADK / Centro Negra': 'https://web.archive.org/web/20191210160923/http://aadk.es/noticias/artes-marciales-para-artistas-arte-contemporaneo-vs-artes-marciales/' }],
   ['2019','7 Mar','The Lost Color, screening at ¡ESCUCHA!, Sala Cruce, Madrid'],
   ['2019','8 Feb','Performance at Petersburg Art Space'],
   ['2019','22 Jan','Secret Shots with Scott Sinclair at Shiningdarkness, Berlin', { 'Shiningdarkness': 'https://halftheory.com/projects/secretshots/dates/' }],
