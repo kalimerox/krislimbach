@@ -80,6 +80,7 @@ var EVENTS = [
   ['2023','2 Jun','Duo with Mizuki Ishikawa at Atelier Äuglein, Berlin'],
   ['2023','22 Mar','10800 Pixel at friends of friends, A.L. Berlin'],
   ['2022','17 Dec','Broken Music Vol. 2 at Hamburger Bahnhof (until May 2023): Hell’s Bells and Dead + Juicy soundtracks'],
+  ['2022','24/26 Nov','Trajectories for a Landscape, zero point (Meg Stuart, Descha Daemgen & Abraham Hurtado) at HAU3, Berlin: performance and filming', { 'Trajectories for a Landscape': 'https://www.hebbel-am-ufer.de/en/programme/pdetail/zero-point-trajectories-for-a-landscape' }],
   ['2022','22 Nov','10 years of Multiversal at Villa Kuriosum, solo for 10800 Pixel'],
   ['2022','30 Jun','Spectral Evidence tape release concert with Rieko Okuda at Liebig12'],
   ['2022','12 Jun','T.A.T.V. #3.5 with Jeff Surak, DuChamp, Liz Kosack and Munsha at Liebig12'],
