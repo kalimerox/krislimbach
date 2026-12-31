@@ -211,6 +211,7 @@ var DISCO = [
   /* Newest year on top: it is also the "Listen" on the front page. To play it on the site itself, add a video or sound file at the end:
      ['2026', 'a few words about this minute, or empty', 'https://...', 'img/lmo-2026.jpg', 'video/the-last-minute-of-2026.mp4'], */
   ['The Last Minute Of', 'annual series · one minute of sound from the past year, self-published every New Year’s Eve since 2012', 'the-last-minute-of.html', [
+    ['2026', 'with Lele Bing, Justine Leichtling and Hopek Quirin', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2026', 'img/lmo-2026.jpg'],
     ['2025', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2025', 'img/lmo-2025.jpg', 'video/the-last-minute-of-2025.mp4'],
     ['2024', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2024', 'img/lmo-2024.jpg'],
     ['2023', '', 'https://krislimbach.bandcamp.com/track/the-last-minute-of-2023', 'img/lmo-2023.jpg'],
